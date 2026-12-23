@@ -56,13 +56,13 @@ export function Navbar({ route, onNavigate, glassEnabled }: NavbarProps) {
             setMenuOpen(false);
             onNavigate('home');
           }}
-          className="flex items-center gap-2.5 text-left group cursor-pointer"
+          className="flex shrink-0 items-center gap-2.5 whitespace-nowrap text-left group cursor-pointer"
           aria-label="Krystra Music Home"
         >
           <img
             src="/images/logo.png"
             alt="Krystra Music icon"
-            className="h-8 w-8 rounded-lg object-cover ring-1 ring-white/15 shadow-[0_0_20px_color-mix(in_srgb,var(--accent)_35%,transparent)] transition-transform duration-300 group-hover:scale-105"
+            className="h-8 w-8 shrink-0 rounded-lg object-cover ring-1 ring-white/15 shadow-[0_0_20px_color-mix(in_srgb,var(--accent)_35%,transparent)] transition-transform duration-300 group-hover:scale-105"
           />
           <span className="font-display text-base font-bold tracking-tight text-[var(--fg)] sm:text-lg">
             Krystra <span className="font-serif-italic font-normal text-[var(--accent)]">Music</span>
@@ -70,13 +70,13 @@ export function Navbar({ route, onNavigate, glassEnabled }: NavbarProps) {
         </button>
 
         {/* Desktop links */}
-        <nav className="hidden items-center gap-1 md:flex" aria-label="Primary navigation">
+        <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary navigation">
           {NAV_LINKS.map((link) => (
             <button
               key={link.hash}
               type="button"
               onClick={() => handleLink(link.hash)}
-              className="rounded-full px-3.5 py-1.5 text-sm font-medium text-[var(--fg2)] transition-colors hover:bg-white/6 hover:text-[var(--fg)] cursor-pointer"
+              className="whitespace-nowrap shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium text-[var(--fg2)] transition-colors hover:bg-white/6 hover:text-[var(--fg)] cursor-pointer"
             >
               {link.label}
             </button>
@@ -87,7 +87,7 @@ export function Navbar({ route, onNavigate, glassEnabled }: NavbarProps) {
               setMenuOpen(false);
               onNavigate('changelog');
             }}
-            className={`rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors cursor-pointer ${
+            className={`whitespace-nowrap shrink-0 rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors cursor-pointer ${
               route === 'changelog'
                 ? 'bg-[var(--accent)]/15 text-[var(--accent)]'
                 : 'text-[var(--fg2)] hover:bg-white/6 hover:text-[var(--fg)]'
@@ -98,29 +98,29 @@ export function Navbar({ route, onNavigate, glassEnabled }: NavbarProps) {
         </nav>
 
         {/* Actions */}
-        <div className="flex items-center gap-2">
+        <div className="flex shrink-0 items-center gap-2">
           <a
             href={KRYSTRA_META.siteRepoUrl}
             target="_blank"
             rel="noreferrer"
-            className="hidden items-center gap-1.5 rounded-full border border-white/12 bg-white/5 px-3 py-1.5 font-mono-code text-xs text-[var(--fg2)] transition-colors hover:border-white/25 hover:text-[var(--fg)] sm:inline-flex"
+            className="hidden shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border border-white/12 bg-white/5 px-3 py-1.5 font-mono-code text-xs text-[var(--fg2)] transition-colors hover:border-white/25 hover:text-[var(--fg)] sm:inline-flex"
             title="Website source on GitHub"
           >
-            <Github className="h-3.5 w-3.5" />
+            <Github className="h-3.5 w-3.5 shrink-0" />
             <span>Source</span>
           </a>
           <button
             type="button"
             onClick={() => handleLink('#download')}
-            className="btn-shimmer inline-flex items-center gap-1.5 rounded-full bg-[var(--accent)] px-4 py-1.5 text-sm font-semibold text-[var(--on-accent)] shadow-[0_0_24px_color-mix(in_srgb,var(--accent)_40%,transparent)] transition-transform hover:scale-[1.03] active:scale-[0.98] cursor-pointer"
+            className="btn-shimmer inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-[var(--accent)] px-4 py-1.5 text-sm font-semibold text-[var(--on-accent)] shadow-[0_0_24px_color-mix(in_srgb,var(--accent)_40%,transparent)] transition-transform hover:scale-[1.03] active:scale-[0.98] cursor-pointer"
           >
-            <Download className="h-3.5 w-3.5" />
+            <Download className="h-3.5 w-3.5 shrink-0" />
             <span>Get APK</span>
           </button>
           <button
             type="button"
             onClick={() => setMenuOpen((prev) => !prev)}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-white/12 bg-white/5 text-[var(--fg)] md:hidden cursor-pointer"
+            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-white/12 bg-white/5 text-[var(--fg)] lg:hidden cursor-pointer"
             aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={menuOpen}
           >
@@ -142,7 +142,7 @@ export function Navbar({ route, onNavigate, glassEnabled }: NavbarProps) {
 
       {/* Mobile drawer */}
       {menuOpen && (
-        <div className="border-b border-white/10 bg-[#0e0914]/96 px-4 pb-5 pt-3 backdrop-blur-xl md:hidden">
+        <div className="border-b border-white/10 bg-[#0e0914]/96 px-4 pb-5 pt-3 backdrop-blur-xl lg:hidden">
           <div className="flex flex-col gap-1">
             {NAV_LINKS.map((link) => (
               <button
