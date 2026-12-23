@@ -1,0 +1,344 @@
+@import "tailwindcss";
+
+@property --accent {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #ff85bd;
+}
+
+@property --accent-hot {
+  syntax: "<color>";
+  inherits: true;
+  initial-value: #ff2e93;
+}
+
+@property --orb-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+:root {
+  --bg: #0c0811;
+  --sunken: #07050a;
+  --raised: #140e1c;
+  --raised-2: #1a1224;
+  --overlay: #20162c;
+  --fg: #f7eef5;
+  --fg2: #b6a4b8;
+  --fg3: #78657c;
+  --line: rgba(247, 238, 245, 0.09);
+  --line2: rgba(247, 238, 245, 0.17);
+  --accent: #ff85bd;
+  --accent-hot: #ff2e93;
+  --accent-soft: #ffd6ea;
+  --on-accent: #180812;
+  --font-display: "Space Grotesk", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  scrollbar-color: rgba(255, 133, 189, 0.28) #09060d;
+  scrollbar-width: thin;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 80% 50% at 70% -10%, color-mix(in srgb, var(--accent) 13%, transparent), transparent 60%),
+    radial-gradient(ellipse 55% 45% at 10% 18%, color-mix(in srgb, var(--accent-hot) 8%, transparent), transparent 60%),
+    var(--bg);
+  color: var(--fg);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: --accent 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    --accent-hot 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Subtle organic grain so obsidian surfaces feel tactile, not flat */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.032;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 32%, transparent);
+  color: #fff;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Liquid Glass surface inspired by Krystra Music's Android 12+ nav bar */
+.liquid-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.07) 0%,
+    rgba(20, 14, 28, 0.68) 45%,
+    rgba(20, 14, 28, 0.82) 100%
+  );
+  backdrop-filter: blur(20px) saturate(1.45);
+  -webkit-backdrop-filter: blur(20px) saturate(1.45);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 -1px 0 rgba(255, 133, 189, 0.08),
+    0 20px 50px rgba(0, 0, 0, 0.48);
+}
+
+.solid-glass-fallback {
+  background: var(--raised);
+  border: 1px solid var(--line2);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+/* Animated orbital prism border */
+.orb-border {
+  position: relative;
+}
+
+.orb-border::before {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  padding: 1px;
+  background: conic-gradient(
+    from var(--orb-angle),
+    transparent 0deg,
+    color-mix(in srgb, var(--accent) 85%, white) 65deg,
+    var(--accent-hot) 120deg,
+    transparent 200deg,
+    color-mix(in srgb, var(--accent) 45%, transparent) 290deg,
+    transparent 360deg
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+  animation: orb-spin 9s linear infinite;
+}
+
+@keyframes orb-spin {
+  to {
+    --orb-angle: 360deg;
+  }
+}
+
+/* Cursor-reactive card sheen */
+.spotlight-card {
+  position: relative;
+  overflow: hidden;
+  background: var(--raised);
+  border: 1px solid var(--line);
+  transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.spotlight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  background: radial-gradient(
+    360px circle at var(--mx, 50%) var(--my, 50%),
+    color-mix(in srgb, var(--accent) 13%, transparent),
+    transparent 65%
+  );
+}
+
+.spotlight-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 34%, var(--line2));
+}
+
+.spotlight-card:hover::before {
+  opacity: 1;
+}
+
+/* Shimmer primary CTA */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 75%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.42) 50%,
+    transparent 100%
+  );
+  transform: skewX(-18deg);
+  transition: left 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-shimmer:hover::after {
+  left: 140%;
+}
+
+/* Ticker marquee */
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 38s linear infinite;
+}
+
+.marquee-wrap:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Equalizer mini bars */
+@keyframes eq-bounce {
+  0%, 100% {
+    transform: scaleY(0.25);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+/* Range input styling for Sound Studio */
+input[type="range"].krystra-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 999px;
+  height: 6px;
+  outline: none;
+}
+
+input[type="range"].krystra-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--accent);
+  border: 3px solid #fff;
+  box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 65%, transparent);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].krystra-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.14);
+}
+
+input[type="range"].krystra-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--accent);
+  border: 3px solid #fff;
+  box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 65%, transparent);
+  cursor: pointer;
+}
+
+/* Custom reveal animation */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Floating hero phone gently breathes */
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+.float-slow {
+  animation: float-slow 6.5s ease-in-out infinite;
+}
+
+.float-slow-delay {
+  animation: float-slow 7.5s ease-in-out infinite 1.2s;
+}
+
+/* Hide scrollbars cleanly for horizontal pills */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .orb-border::before,
+  .marquee-track,
+  .float-slow,
+  .float-slow-delay {
+    animation: none !important;
+  }
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Custom focus indicator */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Smooth details accordion */
+details summary::-webkit-details-marker {
+  display: none;
+}
