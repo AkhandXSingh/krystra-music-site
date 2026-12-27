@@ -66,7 +66,7 @@ export function Hero({
           </p>
 
           <button type="button" onClick={() => onScrollTo('#gallery')} className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-left text-sm font-semibold text-[var(--accent)] hover:underline">
-            Preview v1.1 · JamesDSP and lossless audio <ArrowDownRight className="h-4 w-4 shrink-0" />
+            Explore v1.1 · JamesDSP and lossless audio <ArrowDownRight className="h-4 w-4 shrink-0" />
           </button>
 
           {/* CTA pills */}
@@ -144,7 +144,7 @@ export function Hero({
             <div className="float-slow-delay absolute right-0 top-14 z-10 w-[44%] max-w-[205px] rotate-8 rounded-[28px] border border-white/14 bg-[#09060c] p-1.5 shadow-[0_30px_70px_rgba(0,0,0,0.65)] transition-transform duration-500 hover:-translate-y-2 hover:rotate-4 sm:right-2">
               <img
                 src="/images/v11-jamesdsp.png"
-                alt="JamesDSP controls in the Krystra Music v1.1 preview"
+                alt="JamesDSP controls in the Krystra Music v1.1"
                 className="aspect-[9/20] w-full rounded-[22px] object-cover object-top"
               />
             </div>

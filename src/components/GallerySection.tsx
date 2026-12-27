@@ -49,7 +49,7 @@ export function GallerySection() {
               Real Android screens.
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-[var(--fg2)]">
-              Preview eight screens from v1.1 on Android 15. Explore JamesDSP, lossless sources and privacy settings, or browse the v1.0 gallery.
+              See eight screens from v1.1 on Android 15. Explore JamesDSP, lossless sources and privacy settings, or browse the v1.0 gallery.
             </p>
           </div>
 
@@ -125,7 +125,7 @@ export function GallerySection() {
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="font-display text-sm font-bold text-[var(--fg)]">{item.title}</h3>
                   <span className="font-mono-code text-[10px] uppercase tracking-wider text-[var(--accent)]">
-                    {item.id.startsWith('v11-') ? 'v1.1 preview' : item.category}
+                    {item.id.startsWith('v11-') ? 'v1.1' : item.category}
                   </span>
                 </div>
                 <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-[var(--fg2)]">

@@ -29,7 +29,7 @@ export interface AppFontPreview {
 
 export interface FeatureItem {
   title: string;
-  preview?: boolean;
+  newInV11?: boolean;
   description: string;
   category: 'Playback' | 'Sound & Audio' | 'Library & Offline' | 'Lyrics & Design';
   iconName:
@@ -82,18 +82,18 @@ export interface ChangelogRelease {
 
 export const KRYSTRA_META = {
   name: 'Krystra Music',
-  version: 'v1.0',
-  tag: 'v1.0-Private-beta',
-  releaseDate: 'December 21, 2026',
+  version: 'v1.1',
+  tag: 'v1.1-Private-beta',
+  releaseDate: 'December 28, 2026',
   minAndroid: 'Android 8.0+',
   license: 'GPL-3.0',
   developer: 'Akhand Pratap Singh',
   developerUrl: 'https://github.com/AkhandXSingh',
   repoUrl: 'https://github.com/AkhandXSingh/KrystraMusic',
-  releaseUrl: 'https://github.com/AkhandXSingh/KrystraMusic/releases/tag/v1.0-Private-beta',
+  releaseUrl: 'https://github.com/AkhandXSingh/KrystraMusic/releases/tag/v1.1-Private-beta',
   issuesUrl: 'https://github.com/AkhandXSingh/KrystraMusic/issues',
   checksumsUrl:
-    'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.0-Private-beta/SHA256SUMS.txt',
+    'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/SHA256SUMS.txt',
   galleryUrl: 'https://github.com/AkhandXSingh/KrystraMusic/blob/main/docs/GALLERY.md',
   changelogUrl: 'https://github.com/AkhandXSingh/KrystraMusic/blob/main/CHANGELOG.md',
   siteRepoUrl: 'https://github.com/AkhandXSingh/krystra-music-site',
@@ -105,46 +105,46 @@ export const APK_BUILDS: ApkBuild[] = [
     id: 'universal',
     label: 'Universal',
     arch: 'All ABIs',
-    size: '76.1 MB',
-    fileName: 'Krystra-Music-v1.0-Private-beta-universal.apk',
+    size: '74.5 MB',
+    fileName: 'Krystra-Music-v1.1-Private-beta-universal.apk',
     bestFor: 'Works on every supported Android 8.0+ phone, tablet, or emulator. Pick this if unsure.',
     recommended: true,
-    sha256: '3ee2c11f79fd914cfe74584689769e17528de764a3c430e72396c29729bd565a',
+    sha256: 'a6589ad9957dcafab4dd2dfa501df200509d05f963850b6d1428e594e8e2275e',
     downloadUrl:
-      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.0-Private-beta/Krystra-Music-v1.0-Private-beta-universal.apk',
+      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/Krystra-Music-v1.1-Private-beta-universal.apk',
   },
   {
     id: 'arm64',
     label: 'arm64-v8a',
     arch: '64-bit ARM',
-    size: '41.5 MB',
-    fileName: 'Krystra-Music-v1.0-Private-beta_arm64-v8a.apk',
+    size: '36.3 MB',
+    fileName: 'Krystra-Music-v1.1-Private-beta_arm64-v8a.apk',
     bestFor: 'Best size-to-speed pick for modern Android phones and tablets made in the last 7 years.',
-    sha256: 'efe8dd440ee78a7a6687a6643f69a3f165c23a9dff0ad7c685b6a4d89c6fd1ce',
+    sha256: '1544c82d9a8a7d68e8d36a22290bd6bb349f26ad0b86ac9275467bfd9a232eac',
     downloadUrl:
-      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.0-Private-beta/Krystra-Music-v1.0-Private-beta_arm64-v8a.apk',
+      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/Krystra-Music-v1.1-Private-beta_arm64-v8a.apk',
   },
   {
     id: 'armv7',
     label: 'armeabi-v7a',
     arch: '32-bit ARM',
-    size: '35.6 MB',
-    fileName: 'Krystra-Music-v1.0-Private-beta_armeabi-v7a.apk',
+    size: '30.0 MB',
+    fileName: 'Krystra-Music-v1.1-Private-beta_armeabi-v7a.apk',
     bestFor: 'Smallest download tailored for older 32-bit ARM Android phones and lightweight hardware.',
-    sha256: '54e8165eb7a3d5d9606d7f3dcf612de32a6a79f6d3e03351cc5e64bede3ba2c9',
+    sha256: '852bbe1c723d85ce4feb0031d0da0aa8e290f0650bb50ef0f91e058c82496fe1',
     downloadUrl:
-      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.0-Private-beta/Krystra-Music-v1.0-Private-beta_armeabi-v7a.apk',
+      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/Krystra-Music-v1.1-Private-beta_armeabi-v7a.apk',
   },
   {
     id: 'x86_64',
     label: 'x86_64',
     arch: '64-bit Intel/AMD',
-    size: '43.6 MB',
-    fileName: 'Krystra-Music-v1.0-Private-beta_x86_64.apk',
+    size: '38.7 MB',
+    fileName: 'Krystra-Music-v1.1-Private-beta_x86_64.apk',
     bestFor: 'Built for Android emulators, Chromebooks, and Intel/AMD-based Android tablets.',
-    sha256: 'c04326fd0aa85113b65f601e81efd82ed7e094f4e92c350591b21ee6cc2e09a4',
+    sha256: '76fb75b2254247bf6d1f29aefb02db79ce4b8df126e929795b4491e942141546',
     downloadUrl:
-      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.0-Private-beta/Krystra-Music-v1.0-Private-beta_x86_64.apk',
+      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/Krystra-Music-v1.1-Private-beta_x86_64.apk',
   },
 ];
 
@@ -277,42 +277,42 @@ export const FEATURES: FeatureItem[] = [
     description: 'Choose Tidal Hi-Fi or Krystra Music Hi-Res Lossless under Sources. Available quality depends on the community server and the track.',
     category: 'Playback',
     iconName: 'waves',
-    preview: true,
+    newInV11: true,
   },
   {
     title: 'JamesDSP',
     description: 'Shape the sound with parametric EQ, convolution and crossfeed. Save presets for different listening devices.',
     category: 'Sound & Audio',
     iconName: 'sliders',
-    preview: true,
+    newInV11: true,
   },
   {
     title: 'Your Privacy',
     description: 'Pause listening or search history without clearing earlier activity. Block screenshots and screen recordings of the app.',
     category: 'Library & Offline',
     iconName: 'shield',
-    preview: true,
+    newInV11: true,
   },
   {
     title: 'TIDAL Library',
     description: 'Browse liked tracks and playlists after signing in with a registered public client ID. Pick playback sources separately.',
     category: 'Library & Offline',
     iconName: 'list',
-    preview: true,
+    newInV11: true,
   },
   {
     title: 'Rust Audio Engine',
     description: 'Process playback audio in Rust. Krystra switches to Kotlin automatically when the native engine is unavailable.',
     category: 'Sound & Audio',
     iconName: 'gauge',
-    preview: true,
+    newInV11: true,
   },
   {
     title: 'Glass & Motion',
     description: 'Adjust Liquid Glass intensity, turn like animations on or off and preview back gestures on supported Android 14+ devices.',
     category: 'Lyrics & Design',
     iconName: 'sparkles',
-    preview: true,
+    newInV11: true,
   },
   // Playback (6)
   {
@@ -660,8 +660,12 @@ export const FAQ_ITEMS = [
     a: 'No. To listen right away without an account, open Library → Local music and allow audio file access. Signing in is only needed if you want to browse YouTube Music recommendations or connect personal playlists.',
   },
   {
-    q: 'What is coming in v1.1?',
-    a: 'The v1.1 preview adds JamesDSP, Tidal Hi-Fi, Krystra Music Hi-Res Lossless and privacy controls. The downloads here are still v1.0. The new sources are optional and depend on your server, network and audio setup.',
+    q: 'Can I install v1.1 over v1.0?',
+    a: 'Android requires a fresh install because v1.1 uses a new signing key. In v1.0, go to Settings → Backup and Restore → Export data. Save and check the JSON file outside the app before uninstalling. Keep separate copies of your downloads. Install v1.1, use Import data to restore settings and listening history, then sign in again.',
+  },
+  {
+    q: 'What changed in v1.1?',
+    a: 'Version 1.1 adds JamesDSP, Tidal Hi-Fi, Krystra Music Hi-Res Lossless and privacy controls. The new sources are optional and depend on your server, network and audio setup.',
   },
   {
     q: 'Which APK file should I download?',
@@ -673,7 +677,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'How does Krystra verify updates before installing?',
-    a: 'Before opening the installer, Krystra checks the file size, SHA-256 digest, package name, signing certificate and version code. Install updates over your current copy to keep your library.',
+    a: 'Before opening the installer, Krystra checks the file size, SHA-256 digest, package name, signing certificate and version code. Updates with a matching signing key can be installed over your existing copy. Moving from v1.0 to v1.1 requires a backup and a fresh install.',
   },
   {
     q: 'Will 8D Audio and the Equalizer work with a USB DAC?',
@@ -687,11 +691,18 @@ export const FAQ_ITEMS = [
 
 export const CHANGELOG_RELEASES: ChangelogRelease[] = [
   {
-    "version": "v1.1 preview",
+    "version": "v1.1",
     "tag": "v1.1-Private-beta",
-    "date": "In testing",
+    "date": "December 28, 2026",
+    "isLatest": true,
     "headline": "Lossless sources, JamesDSP, a Rust audio engine and new privacy controls",
     "groups": [
+      {
+        "heading": "Moving from v1.0",
+        "items": [
+          "Android requires a fresh install because v1.1 uses a new signing key. In v1.0, go to Settings → Backup and Restore → Export data. Save and check the JSON file outside the app before uninstalling. Keep separate copies of your downloads. Install v1.1, use Import data to restore settings and listening history, then sign in again."
+        ]
+      },
       {
         "heading": "Lossless sources and accounts",
         "items": [
@@ -725,7 +736,6 @@ export const CHANGELOG_RELEASES: ChangelogRelease[] = [
     tag: 'v1.0-Private-beta',
     date: 'December 21, 2026',
     headline: 'Initial release — Local library, streaming, 8D Audio, 7-band EQ & Liquid Glass',
-    isLatest: true,
     groups: [
       {
         heading: 'Find and organize music',

@@ -51,7 +51,7 @@ export function ChangelogPage({ onBack, glassEnabled }: ChangelogPageProps) {
             Changelog
           </h1>
           <p className="mt-2 text-sm text-[var(--fg2)]">
-            Release history and previews for {KRYSTRA_META.name} on Android.
+            Release history for {KRYSTRA_META.name} on Android.
           </p>
         </div>
 

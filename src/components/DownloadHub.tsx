@@ -58,8 +58,21 @@ export function DownloadHub({ selectedBuildId, onSelectBuild, glassEnabled }: Do
           </p>
         </div>
 
+        <aside aria-labelledby="upgrade-title" className="mx-auto mt-8 max-w-3xl rounded-2xl border border-[var(--accent)]/30 bg-[var(--accent)]/8 p-5">
+          <h3 id="upgrade-title" className="font-display font-bold text-[var(--fg)]">
+            Moving from v1.0? Back up before uninstalling.
+          </h3>
+          <p className="mt-2 text-sm leading-relaxed text-[var(--fg2)]">
+            Android requires a fresh install because v1.1 uses a new signing key.
+            In v1.0, open <strong className="text-[var(--fg)]">Settings → Backup and Restore → Export data</strong>.
+            Save and verify the file outside the app. Keep separate copies of your downloads.
+            Then uninstall v1.0, install v1.1 and use <strong className="text-[var(--fg)]">Import data</strong> to
+            restore settings and listening history. Sign in again to reconnect your accounts.
+          </p>
+        </aside>
+
         {/* 4 architecture selector cards */}
-        <div className="reveal mt-12 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="reveal mt-8 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-4">
           {APK_BUILDS.map((build) => {
             const active = build.id === selected.id;
             return (
@@ -106,7 +119,7 @@ export function DownloadHub({ selectedBuildId, onSelectBuild, glassEnabled }: Do
                 <ShieldCheck className="h-4 w-4 shrink-0" />
                 <span>Selected package · Signed Android APK</span>
               </div>
-              <h3 className="font-display mt-2 truncate text-xl font-bold text-[var(--fg)] sm:text-2xl">
+              <h3 className="font-display mt-2 break-words text-xl font-bold text-[var(--fg)] sm:text-2xl">
                 {selected.fileName}
               </h3>
               <p className="mt-1 text-sm text-[var(--fg2)]">
