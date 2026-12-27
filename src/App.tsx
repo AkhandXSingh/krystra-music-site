@@ -169,7 +169,7 @@ export function App() {
               </div>
             </section>
 
-            {/* Categorized 24-Feature Bento Grid */}
+            {/* Feature filters */}
             <FeaturesSection />
 
             {/* Interactive Appearance & Offline Font Lab */}

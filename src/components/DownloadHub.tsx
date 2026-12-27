@@ -230,7 +230,7 @@ export function DownloadHub({ selectedBuildId, onSelectBuild, glassEnabled }: Do
                 Private Beta Downloads
               </h3>
               <p className="mt-1 text-xs leading-relaxed text-[var(--fg2)]">
-                The <code className="font-mono-code text-[var(--fg)]">v1.0-Private-beta</code>{' '}
+                The <code className="font-mono-code text-[var(--fg)]">{KRYSTRA_META.tag}</code>{' '}
                 APKs live in a private GitHub repository. Sign in to GitHub with access to download,
                 or add a read-only fine-grained token in{' '}
                 <strong className="text-[var(--fg)]">Settings → Update</strong> for verified in-app

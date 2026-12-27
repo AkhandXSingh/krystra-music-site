@@ -9,10 +9,10 @@ Official showcase and download hub for **Krystra Music** (`v1.0 Private Beta`) o
   - Draggable **8D Audio Orbital Radar** with real stereo panning, rear-field roll-off, rotation speed (`Hz`), spatial depth, and procedural room reverb (`Studio`, `Medium Room`, `Concert Hall`).
   - Live **7-Band Equalizer** (`60 Hz` – `14 kHz`) with real `BiquadFilterNode` curve, presets, and L/R stereo balance.
 - **Appearance & Offline Font Lab** — Switch live accent moods across the page, toggle Liquid Glass vs Performance Mode, and preview Krystra’s 6 offline fonts inside a live Lyric Card / Vertical Story previewer.
-- **Categorized Capabilities Grid** — Filter 24 Android features across Playback, Sound & Audio, Library & Offline, and Lyrics & Design.
-- **Screen Tour & Lightbox** — 15 clean Android screenshots with category filtering and keyboard-accessible lightbox.
+- **Categorized Capabilities Grid** — Filter 24 released features and six v1.1 previews across Playback, Sound & Audio, Library & Offline, and Lyrics & Design.
+- **Screen Tour & Lightbox** — 23 Android screenshots, including eight v1.1 preview screens, with category filtering and keyboard-accessible lightbox.
 - **Smart APK Selector & SHA-256 Verifier** — Architecture comparison (`Universal`, `arm64-v8a`, `armeabi-v7a`, `x86_64`) with one-click digest copy and `sha256sum` / PowerShell verification commands.
-- **Dedicated `/changelog` Route** — Searchable release notes synced with `v1.0-Private-beta`.
+- **Dedicated `/changelog` Route** — Searchable release notes covering v1.0 and the upcoming v1.1 update.
 
 ## Local Development
 

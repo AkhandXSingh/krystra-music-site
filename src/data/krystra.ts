@@ -29,6 +29,7 @@ export interface AppFontPreview {
 
 export interface FeatureItem {
   title: string;
+  preview?: boolean;
   description: string;
   category: 'Playback' | 'Sound & Audio' | 'Library & Offline' | 'Lyrics & Design';
   iconName:
@@ -271,6 +272,48 @@ export const MARQUEE_ITEMS = [
 ];
 
 export const FEATURES: FeatureItem[] = [
+  {
+    title: 'Tidal Hi-Fi & Hi-Res Lossless',
+    description: 'Choose Tidal Hi-Fi or Krystra Music Hi-Res Lossless under Sources. Available quality depends on the community server and the track.',
+    category: 'Playback',
+    iconName: 'waves',
+    preview: true,
+  },
+  {
+    title: 'JamesDSP',
+    description: 'Shape the sound with parametric EQ, convolution and crossfeed. Save presets for different listening devices.',
+    category: 'Sound & Audio',
+    iconName: 'sliders',
+    preview: true,
+  },
+  {
+    title: 'Your Privacy',
+    description: 'Pause listening or search history without clearing earlier activity. Block screenshots and screen recordings of the app.',
+    category: 'Library & Offline',
+    iconName: 'shield',
+    preview: true,
+  },
+  {
+    title: 'TIDAL Library',
+    description: 'Browse liked tracks and playlists after signing in with a registered public client ID. Pick playback sources separately.',
+    category: 'Library & Offline',
+    iconName: 'list',
+    preview: true,
+  },
+  {
+    title: 'Rust Audio Engine',
+    description: 'Process playback audio in Rust. Krystra switches to Kotlin automatically when the native engine is unavailable.',
+    category: 'Sound & Audio',
+    iconName: 'gauge',
+    preview: true,
+  },
+  {
+    title: 'Glass & Motion',
+    description: 'Adjust Liquid Glass intensity, turn like animations on or off and preview back gestures on supported Android 14+ devices.',
+    category: 'Lyrics & Design',
+    iconName: 'sparkles',
+    preview: true,
+  },
   // Playback (6)
   {
     title: 'Stream & Local Together',
@@ -426,6 +469,70 @@ export const FEATURES: FeatureItem[] = [
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    "id": "v11-sources",
+    "title": "Lossless sources",
+    "category": "Playback",
+    "caption": "Set the order for Tidal Hi-Fi and Krystra Music Hi-Res Lossless.",
+    "image": "/images/v11-sources.png",
+    "alt": "Krystra Music on Android 15. Set the order for Tidal Hi-Fi and Krystra Music Hi-Res Lossless."
+  },
+  {
+    "id": "v11-jamesdsp",
+    "title": "JamesDSP",
+    "category": "Sound",
+    "caption": "Choose effects and equalizers, then save the sound as a preset.",
+    "image": "/images/v11-jamesdsp.png",
+    "alt": "Krystra Music on Android 15. Choose effects and equalizers, then save the sound as a preset."
+  },
+  {
+    "id": "v11-parametric-eq",
+    "title": "Parametric EQ",
+    "category": "Sound",
+    "caption": "Adjust preamp gain and individual bands or import an EqualizerAPO profile.",
+    "image": "/images/v11-parametric-eq.png",
+    "alt": "Krystra Music on Android 15. Adjust preamp gain and individual bands or import an EqualizerAPO profile."
+  },
+  {
+    "id": "v11-privacy",
+    "title": "Your Privacy",
+    "category": "System",
+    "caption": "Pause listening or search history independently and block screenshots.",
+    "image": "/images/v11-privacy.png",
+    "alt": "Krystra Music on Android 15. Pause listening or search history independently and block screenshots."
+  },
+  {
+    "id": "v11-glass-intensity",
+    "title": "Glass intensity",
+    "category": "Design",
+    "caption": "Adjust the strength of Liquid Glass from 0% to 150%.",
+    "image": "/images/v11-glass-intensity.png",
+    "alt": "Krystra Music on Android 15. Adjust the strength of Liquid Glass from 0% to 150%."
+  },
+  {
+    "id": "v11-dynamic-bass",
+    "title": "Dynamic bass boost",
+    "category": "Sound",
+    "caption": "Set the maximum gain for dynamic bass boost.",
+    "image": "/images/v11-dynamic-bass.png",
+    "alt": "Krystra Music on Android 15. Set the maximum gain for dynamic bass boost."
+  },
+  {
+    "id": "v11-tidal",
+    "title": "TIDAL account",
+    "category": "Library",
+    "caption": "Connect a TIDAL library through a browser with a registered public client ID.",
+    "image": "/images/v11-tidal.png",
+    "alt": "Krystra Music on Android 15. Connect a TIDAL library through a browser with a registered public client ID."
+  },
+  {
+    "id": "v11-heart",
+    "title": "Like animation",
+    "category": "Player",
+    "caption": "See the heart animation when you like a track in the player.",
+    "image": "/images/v11-heart.png",
+    "alt": "Krystra Music on Android 15. See the heart animation when you like a track in the player."
+  },
+  {
     id: 'player',
     title: 'Now Playing',
     category: 'Player',
@@ -553,16 +660,20 @@ export const FAQ_ITEMS = [
     a: 'No. To listen right away without an account, open Library → Local music and allow audio file access. Signing in is only needed if you want to browse YouTube Music recommendations or connect personal playlists.',
   },
   {
+    q: 'What is coming in v1.1?',
+    a: 'The v1.1 preview adds JamesDSP, Tidal Hi-Fi, Krystra Music Hi-Res Lossless and privacy controls. The downloads here are still v1.0. The new sources are optional and depend on your server, network and audio setup.',
+  },
+  {
     q: 'Which APK file should I download?',
-    a: 'If you are unsure, pick Universal (76.1 MB)—it runs on every supported Android 8.0+ device. Most modern Android phones can save space with arm64-v8a (41.5 MB), while older 32-bit devices use armeabi-v7a (35.6 MB) and emulators use x86_64 (43.6 MB).',
+    a: 'Choose Universal if you are unsure. Most recent phones and tablets use arm64-v8a. Older 32-bit ARM devices use armeabi-v7a. Choose x86_64 for compatible emulators and Intel or AMD devices.',
   },
   {
     q: 'Why does the download link ask me to sign in to GitHub?',
-    a: 'Krystra Music v1.0 is currently distributed as a Private Beta inside the AkhandXSingh/KrystraMusic GitHub repository. Only GitHub accounts with access to that repository can download the APKs or connect a read-only fine-grained token inside Settings → Update.',
+    a: 'Krystra Music is currently distributed as a Private Beta inside the AkhandXSingh/KrystraMusic GitHub repository. Only GitHub accounts with access to that repository can download the APKs or connect a read-only fine-grained token inside Settings → Update.',
   },
   {
     q: 'How does Krystra verify updates before installing?',
-    a: 'Before Android opens the installer, Krystra checks five things on the downloaded APK: exact file size, SHA-256 digest, package name, signing certificate, and version code. When replacing an existing v1.0 build manually, it preserves the same signing key so your library stays intact.',
+    a: 'Before opening the installer, Krystra checks the file size, SHA-256 digest, package name, signing certificate and version code. Install updates over your current copy to keep your library.',
   },
   {
     q: 'Will 8D Audio and the Equalizer work with a USB DAC?',
@@ -575,6 +686,40 @@ export const FAQ_ITEMS = [
 ];
 
 export const CHANGELOG_RELEASES: ChangelogRelease[] = [
+  {
+    "version": "v1.1 preview",
+    "tag": "v1.1-Private-beta",
+    "date": "In testing",
+    "headline": "Lossless sources, JamesDSP, a Rust audio engine and new privacy controls",
+    "groups": [
+      {
+        "heading": "Lossless sources and accounts",
+        "items": [
+          "In Settings → Sources, enable Tidal Hi-Fi and Krystra Music Hi-Res Lossless separately. Select Lossless for Wi-Fi or mobile data to use them. Both are optional community sources. Availability and audio quality depend on the server and track.",
+          "Choose a Tidal Hi-Fi server and decide whether to try backups. Krystra checks the primary first and retries failed health checks. Both sources reject incomplete FLAC headers and direct files that cannot be read.",
+          "In Account & integrations, enter a registered public TIDAL client ID to connect through the browser. Browse playlists and liked tracks. Account access and playback sources are configured separately."
+        ]
+      },
+      {
+        "heading": "Sound and playback",
+        "items": [
+          "Open Playback → JamesDSP to adjust output gain, compander, dynamic bass, tube saturation, multimodal EQ, graphic EQ, parametric EQ, reverb, stereo width and crossfeed.",
+          "Load ViPER DDC corrections, convolution impulses and Liveprog scripts. Save presets and assign them to output devices. Bit-perfect playback bypasses these effects.",
+          "Parametric EQ accepts named and numeric filters. Preamp gain works with no bands and keeps the shape of an active graphic EQ curve.",
+          "The Android audio processing chain now runs in Rust with an automatic Kotlin fallback. Playback controls and the rest of the interface remain in Kotlin."
+        ]
+      },
+      {
+        "heading": "Privacy, appearance and updates",
+        "items": [
+          "In Your Privacy, pause listening and search history independently, keep existing records and block screenshots and screen recordings of the app.",
+          "In Appearance, toggle like animations, adjust Liquid Glass intensity from 0% to 150% and preview back gestures on supported Android 14+ devices.",
+          "Find the release history in Settings → Update → Changelog, even when offline.",
+          "Long source names wrap on small displays. The Liquid Glass intensity label stays readable in dark mode."
+        ]
+      }
+    ]
+  },
   {
     version: 'v1.0',
     tag: 'v1.0-Private-beta',

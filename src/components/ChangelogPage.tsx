@@ -21,7 +21,9 @@ export function ChangelogPage({ onBack, glassEnabled }: ChangelogPageProps) {
             (line) =>
               line.toLowerCase().includes(q) ||
               g.heading.toLowerCase().includes(q) ||
-              rel.version.toLowerCase().includes(q)
+              rel.version.toLowerCase().includes(q) ||
+              rel.headline.toLowerCase().includes(q) ||
+              rel.tag.toLowerCase().includes(q)
           ),
         }))
         .filter((g) => g.items.length > 0);
@@ -49,7 +51,7 @@ export function ChangelogPage({ onBack, glassEnabled }: ChangelogPageProps) {
             Changelog
           </h1>
           <p className="mt-2 text-sm text-[var(--fg2)]">
-            Every update shipped for {KRYSTRA_META.name} on Android.
+            Release history and previews for {KRYSTRA_META.name} on Android.
           </p>
         </div>
 

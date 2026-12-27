@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react';
 import { GALLERY_ITEMS } from '../data/krystra';
 
-const CATEGORIES = ['All', 'Player', 'Sound', 'Lyrics', 'Library', 'Design', 'System'];
+const CATEGORIES = ['All', 'v1.1', 'Player', 'Sound', 'Lyrics', 'Library', 'Design', 'System'];
 
 export function GallerySection() {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -10,6 +10,7 @@ export function GallerySection() {
   const trackRef = useRef<HTMLDivElement>(null);
 
   const items = useMemo(() => {
+    if (activeCategory === 'v1.1') return GALLERY_ITEMS.filter((item) => item.id.startsWith('v11-'));
     if (activeCategory === 'All') return GALLERY_ITEMS;
     return GALLERY_ITEMS.filter((item) => item.category === activeCategory);
   }, [activeCategory]);
@@ -47,6 +48,9 @@ export function GallerySection() {
             <h2 className="font-display mt-3 text-3xl font-bold tracking-[-0.03em] text-[var(--fg)] sm:text-5xl">
               Real Android screens.
             </h2>
+            <p className="mt-3 max-w-xl text-sm leading-relaxed text-[var(--fg2)]">
+              Preview eight screens from v1.1 on Android 15. Explore JamesDSP, lossless sources and privacy settings, or browse the v1.0 gallery.
+            </p>
           </div>
 
           <div className="flex items-center gap-2.5">
@@ -77,6 +81,7 @@ export function GallerySection() {
           {CATEGORIES.map((cat) => (
             <button
               key={cat}
+                aria-pressed={activeCategory === cat}
               type="button"
               onClick={() => setActiveCategory(cat)}
               className={`shrink-0 rounded-full px-4 py-1.5 text-xs font-semibold transition-all cursor-pointer ${
@@ -110,7 +115,7 @@ export function GallerySection() {
                   src={item.image}
                   alt={item.alt}
                   loading="lazy"
-                  className="aspect-[9/20] w-full rounded-[21px] object-cover object-top"
+                  className="aspect-[9/20] w-full rounded-[21px] object-contain object-center"
                 />
                 <span className="absolute right-4 top-4 flex h-8 w-8 items-center justify-center rounded-full bg-black/65 text-white opacity-0 backdrop-blur-md transition-opacity group-hover:opacity-100">
                   <Expand className="h-3.5 w-3.5" />
@@ -120,7 +125,7 @@ export function GallerySection() {
                 <div className="flex items-center justify-between gap-2">
                   <h3 className="font-display text-sm font-bold text-[var(--fg)]">{item.title}</h3>
                   <span className="font-mono-code text-[10px] uppercase tracking-wider text-[var(--accent)]">
-                    {item.category}
+                    {item.id.startsWith('v11-') ? 'v1.1 preview' : item.category}
                   </span>
                 </div>
                 <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-[var(--fg2)]">

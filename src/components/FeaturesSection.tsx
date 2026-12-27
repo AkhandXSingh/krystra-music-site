@@ -27,8 +27,10 @@ import {
 } from 'lucide-react';
 import { FEATURES, FeatureItem } from '../data/krystra';
 
-const FILTER_TABS: ('All' | FeatureItem['category'])[] = [
+type Filter = 'All' | 'v1.1 preview' | FeatureItem['category'];
+const FILTER_TABS: Filter[] = [
   'All',
+  'v1.1 preview',
   'Playback',
   'Sound & Audio',
   'Library & Offline',
@@ -90,10 +92,11 @@ function FeatureIcon({ name }: { name: FeatureItem['iconName'] }) {
 }
 
 export function FeaturesSection() {
-  const [category, setCategory] = useState<'All' | FeatureItem['category']>('All');
+  const [category, setCategory] = useState<Filter>('All');
 
   const visible = useMemo(() => {
     if (category === 'All') return FEATURES;
+    if (category === 'v1.1 preview') return FEATURES.filter((f) => f.preview);
     return FEATURES.filter((f) => f.category === category);
   }, [category]);
 
@@ -118,8 +121,7 @@ export function FeaturesSection() {
               </span>
             </h2>
             <p className="mt-4 text-base text-[var(--fg2)]">
-              Trimmed down to what actually matters on your phone — no background party polling, no
-              bundled watch APK, and 11+ MB smaller than early builds.
+              Explore the current app and see what’s coming in v1.1. Preview features are still in testing.
             </p>
           </div>
 
@@ -127,6 +129,7 @@ export function FeaturesSection() {
             {FILTER_TABS.map((tab) => (
               <button
                 key={tab}
+                aria-pressed={category === tab}
                 type="button"
                 onClick={() => setCategory(tab)}
                 className={`shrink-0 rounded-full px-4 py-1.5 text-xs font-semibold transition-all cursor-pointer ${
@@ -141,7 +144,6 @@ export function FeaturesSection() {
           </div>
         </div>
 
-        {/* Balanced grid — 24 total divides cleanly by 2, 3, and 4 */}
         <div className="mt-10 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
           {visible.map((item) => (
             <div
@@ -154,7 +156,7 @@ export function FeaturesSection() {
                   <FeatureIcon name={item.iconName} />
                 </div>
                 <span className="font-mono-code text-[10px] uppercase tracking-wider text-[var(--fg3)]">
-                  {item.category}
+                  {item.preview ? <span className="text-[var(--accent)]">v1.1 preview</span> : item.category}
                 </span>
               </div>
               <h3 className="font-display relative z-10 mt-4 text-base font-bold text-[var(--fg)]">

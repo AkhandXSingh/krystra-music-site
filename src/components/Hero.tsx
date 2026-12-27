@@ -65,6 +65,10 @@ export function Hero({
             wrapped in Liquid Glass for Android.
           </p>
 
+          <button type="button" onClick={() => onScrollTo('#gallery')} className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-left text-sm font-semibold text-[var(--accent)] hover:underline">
+            Preview v1.1 · JamesDSP and lossless audio <ArrowDownRight className="h-4 w-4 shrink-0" />
+          </button>
+
           {/* CTA pills */}
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
             <button
@@ -73,7 +77,7 @@ export function Hero({
               className="btn-shimmer inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-6 py-3.5 text-sm font-bold text-[var(--on-accent)] shadow-[0_12px_36px_color-mix(in_srgb,var(--accent)_38%,transparent)] transition-transform hover:scale-[1.03] active:scale-[0.98] cursor-pointer"
             >
               <Download className="h-4 w-4" />
-              <span>Download APK · 76.1 MB</span>
+              <span>Download APK · {APK_BUILDS[0].size}</span>
             </button>
             <button
               type="button"
@@ -136,11 +140,11 @@ export function Hero({
               />
             </div>
 
-            {/* Right tilted phone: 8D Audio Radar */}
+            {/* JamesDSP preview */}
             <div className="float-slow-delay absolute right-0 top-14 z-10 w-[44%] max-w-[205px] rotate-8 rounded-[28px] border border-white/14 bg-[#09060c] p-1.5 shadow-[0_30px_70px_rgba(0,0,0,0.65)] transition-transform duration-500 hover:-translate-y-2 hover:rotate-4 sm:right-2">
               <img
-                src="/images/eightd.png"
-                alt="Krystra Music 8D Audio spatial radar"
+                src="/images/v11-jamesdsp.png"
+                alt="JamesDSP controls in the Krystra Music v1.1 preview"
                 className="aspect-[9/20] w-full rounded-[22px] object-cover object-top"
               />
             </div>
