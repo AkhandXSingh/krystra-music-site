@@ -80,6 +80,8 @@ export interface ChangelogRelease {
   }[];
 }
 
+const releaseAssets = 'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/';
+
 export const KRYSTRA_META = {
   name: 'Krystra Music',
   version: 'v1.1',
@@ -92,8 +94,8 @@ export const KRYSTRA_META = {
   repoUrl: 'https://github.com/AkhandXSingh/KrystraMusic',
   releaseUrl: 'https://github.com/AkhandXSingh/KrystraMusic/releases/tag/v1.1-Private-beta',
   issuesUrl: 'https://github.com/AkhandXSingh/KrystraMusic/issues',
-  checksumsUrl:
-    'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/SHA256SUMS.txt',
+  checksumsUrl: releaseAssets + 'SHA256SUMS.txt',
+  offlineGalleryUrl: releaseAssets + 'Krystra-Music-v1.1-Private-beta-Gallery.zip',
   galleryUrl: 'https://github.com/AkhandXSingh/KrystraMusic/blob/main/docs/GALLERY.md',
   changelogUrl: 'https://github.com/AkhandXSingh/KrystraMusic/blob/main/CHANGELOG.md',
   siteRepoUrl: 'https://github.com/AkhandXSingh/krystra-music-site',
@@ -105,46 +107,42 @@ export const APK_BUILDS: ApkBuild[] = [
     id: 'universal',
     label: 'Universal',
     arch: 'All ABIs',
-    size: '74.5 MB',
+    size: '73.5 MB',
     fileName: 'Krystra-Music-v1.1-Private-beta-universal.apk',
     bestFor: 'Works on every supported Android 8.0+ phone, tablet, or emulator. Pick this if unsure.',
     recommended: true,
-    sha256: 'a6589ad9957dcafab4dd2dfa501df200509d05f963850b6d1428e594e8e2275e',
-    downloadUrl:
-      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/Krystra-Music-v1.1-Private-beta-universal.apk',
+    sha256: '67828e26d0a7f8cbbe07e03fcd8babef042856e8ad73176e9db346dcc65de2a9',
+    downloadUrl: releaseAssets + 'Krystra-Music-v1.1-Private-beta-universal.apk',
   },
   {
     id: 'arm64',
     label: 'arm64-v8a',
     arch: '64-bit ARM',
-    size: '36.3 MB',
+    size: '36.1 MB',
     fileName: 'Krystra-Music-v1.1-Private-beta_arm64-v8a.apk',
     bestFor: 'Best size-to-speed pick for modern Android phones and tablets made in the last 7 years.',
-    sha256: '1544c82d9a8a7d68e8d36a22290bd6bb349f26ad0b86ac9275467bfd9a232eac',
-    downloadUrl:
-      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/Krystra-Music-v1.1-Private-beta_arm64-v8a.apk',
+    sha256: '8f94d8855cfb3bc549d30dcb144223b8368c4a4d08bf7c2b841c78809e3b0eb8',
+    downloadUrl: releaseAssets + 'Krystra-Music-v1.1-Private-beta_arm64-v8a.apk',
   },
   {
     id: 'armv7',
     label: 'armeabi-v7a',
     arch: '32-bit ARM',
-    size: '30.0 MB',
+    size: '29.9 MB',
     fileName: 'Krystra-Music-v1.1-Private-beta_armeabi-v7a.apk',
     bestFor: 'Smallest download tailored for older 32-bit ARM Android phones and lightweight hardware.',
-    sha256: '852bbe1c723d85ce4feb0031d0da0aa8e290f0650bb50ef0f91e058c82496fe1',
-    downloadUrl:
-      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/Krystra-Music-v1.1-Private-beta_armeabi-v7a.apk',
+    sha256: 'a672612b41cb927d1bae8a4c2042c148a6a7aaef637ba0d1e286fe2f3b569a42',
+    downloadUrl: releaseAssets + 'Krystra-Music-v1.1-Private-beta_armeabi-v7a.apk',
   },
   {
     id: 'x86_64',
     label: 'x86_64',
     arch: '64-bit Intel/AMD',
-    size: '38.7 MB',
+    size: '38.4 MB',
     fileName: 'Krystra-Music-v1.1-Private-beta_x86_64.apk',
     bestFor: 'Built for Android emulators, Chromebooks, and Intel/AMD-based Android tablets.',
-    sha256: '76fb75b2254247bf6d1f29aefb02db79ce4b8df126e929795b4491e942141546',
-    downloadUrl:
-      'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/Krystra-Music-v1.1-Private-beta_x86_64.apk',
+    sha256: '1fec730d3430594af1e876c443906a5b1f573264838f3822a8765f4d5cacfdac',
+    downloadUrl: releaseAssets + 'Krystra-Music-v1.1-Private-beta_x86_64.apk',
   },
 ];
 
@@ -272,6 +270,48 @@ export const MARQUEE_ITEMS = [
 ];
 
 export const FEATURES: FeatureItem[] = [
+  {
+    "title": "Lock Screen Player",
+    "description": "Choose a large or compact clock, follow lyrics and control playback over the Android lock screen.",
+    "category": "Playback",
+    "iconName": "clock",
+    "newInV11": true
+  },
+  {
+    "title": "Smart Track Buffering",
+    "description": "Keep a temporary copy as a track plays, including DASH streams. Enable it in Playback when you have data and storage to spare.",
+    "category": "Playback",
+    "iconName": "wifi",
+    "newInV11": true
+  },
+  {
+    "title": "Automix",
+    "description": "Ten transition styles use tempo, key, vocals and phrase boundaries to mix tracks in the final quarter of each song.",
+    "category": "Sound & Audio",
+    "iconName": "waves",
+    "newInV11": true
+  },
+  {
+    "title": "Karaoke",
+    "description": "Adjust just the vocals on less powerful devices. Faster devices can also control drums, bass and other instruments.",
+    "category": "Sound & Audio",
+    "iconName": "sliders",
+    "newInV11": true
+  },
+  {
+    "title": "Library Search",
+    "description": "Search your albums and playlists, check the item count and switch between list and grid views.",
+    "category": "Library & Offline",
+    "iconName": "list",
+    "newInV11": true
+  },
+  {
+    "title": "Full-Screen Artwork",
+    "description": "Fill the landscape player with cover art and see the mesh background follow animated covers.",
+    "category": "Lyrics & Design",
+    "iconName": "palette",
+    "newInV11": true
+  },
   {
     title: 'Tidal Hi-Fi & Hi-Res Lossless',
     description: 'Choose Tidal Hi-Fi or Krystra Music Hi-Res Lossless under Sources. Available quality depends on the community server and the track.',
@@ -469,6 +509,38 @@ export const FEATURES: FeatureItem[] = [
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    "id": "v11-lock-player",
+    "title": "Lock screen player",
+    "category": "Player",
+    "caption": "Control playback, seek or open lyrics without leaving the lock screen.",
+    "image": "/images/v11-lock-player.png",
+    "alt": "Lock screen player in Krystra Music on Android 15. Control playback, seek or open lyrics without leaving the lock screen."
+  },
+  {
+    "id": "v11-home-season",
+    "title": "Seasonal Home",
+    "category": "Design",
+    "caption": "Tap the Santa hat between December 1 and January 6 to start the Christmas playlist.",
+    "image": "/images/v11-home-season.png",
+    "alt": "Seasonal Home in Krystra Music on Android 15. Tap the Santa hat between December 1 and January 6 to start the Christmas playlist."
+  },
+  {
+    "id": "v11-buffering",
+    "title": "Smart track buffering",
+    "category": "Player",
+    "caption": "Keep a temporary copy as you listen for smoother seeking and short network interruptions.",
+    "image": "/images/v11-buffering.png",
+    "alt": "Smart track buffering in Krystra Music on Android 15. Keep a temporary copy as you listen for smoother seeking and short network interruptions."
+  },
+  {
+    "id": "v11-lock-settings",
+    "title": "Lock screen settings",
+    "category": "System",
+    "caption": "Choose a large or compact clock and decide when artwork plays.",
+    "image": "/images/v11-lock-settings.png",
+    "alt": "Lock screen settings in Krystra Music on Android 15. Choose a large or compact clock and decide when artwork plays."
+  },
+  {
     "id": "v11-sources",
     "title": "Lossless sources",
     "category": "Playback",
@@ -660,12 +732,16 @@ export const FAQ_ITEMS = [
     a: 'No. To listen right away without an account, open Library → Local music and allow audio file access. Signing in is only needed if you want to browse YouTube Music recommendations or connect personal playlists.',
   },
   {
+    q: 'How do I get the refresh if I already have v1.1?',
+    a: 'Download one APK and open it to install over your current copy. Keep the app installed. The version code stays at 51, so the in-app updater will not offer this refresh.',
+  },
+  {
     q: 'Can I install v1.1 over v1.0?',
     a: 'Android requires a fresh install because v1.1 uses a new signing key. In v1.0, go to Settings → Backup and Restore → Export data. Save and check the JSON file outside the app before uninstalling. Keep separate copies of your downloads. Install v1.1, use Import data to restore settings and listening history, then sign in again.',
   },
   {
     q: 'What changed in v1.1?',
-    a: 'Version 1.1 adds JamesDSP, Tidal Hi-Fi, Krystra Music Hi-Res Lossless and privacy controls. The new sources are optional and depend on your server, network and audio setup.',
+    a: 'The refresh adds a lock screen player, smart buffering, new Automix transitions, Library search and vocals-only Karaoke. Version 1.1 also includes JamesDSP, Tidal Hi-Fi, Krystra Music Hi-Res Lossless and privacy controls. The new sources are optional and depend on your server, network and audio setup.',
   },
   {
     q: 'Which APK file should I download?',
@@ -695,12 +771,45 @@ export const CHANGELOG_RELEASES: ChangelogRelease[] = [
     "tag": "v1.1-Private-beta",
     "date": "December 28, 2026",
     "isLatest": true,
-    "headline": "Lossless sources, JamesDSP, a Rust audio engine and new privacy controls",
+    "headline": "Lock screen player, Smart track buffering, Automix, Library search and lossless audio",
     "groups": [
+      {
+        "heading": "Installing over v1.1",
+        "items": [
+          "Already on v1.1? Download one APK and open it to install over your current copy. Keep the app installed. The version code stays at 51, so the in-app updater will not offer this refresh."
+        ]
+      },
       {
         "heading": "Moving from v1.0",
         "items": [
           "Android requires a fresh install because v1.1 uses a new signing key. In v1.0, go to Settings → Backup and Restore → Export data. Save and check the JSON file outside the app before uninstalling. Keep separate copies of your downloads. Install v1.1, use Import data to restore settings and listening history, then sign in again."
+        ]
+      },
+      {
+        "heading": "Lock screen and player",
+        "items": [
+          "Turn on Lock screen player in Settings → Lock Screen. Allow display over other apps if Android asks. Choose a clock size, cover style, shortcuts and whether to show the player while paused. Swipe up to reach Android’s normal unlock prompt.",
+          "View lyrics, seek and control playback over the lock screen. The player follows Your Privacy → Block screenshots.",
+          "On tablets and in landscape, cover art can fill the player. Animated artwork now updates the mesh background across both panes.",
+          "Lyrics that contain only a musical note show an instrumental break."
+        ]
+      },
+      {
+        "heading": "Buffering, Automix and Karaoke",
+        "items": [
+          "Settings → Playback → Smart track buffering keeps a temporary copy as you listen. It can smooth out seeks and short connection drops, including on DASH streams. It starts off and uses extra data and storage when enabled.",
+          "Automix chooses between ten transition styles using tempo, key, vocals and phrase boundaries. Mixes start in the last quarter of the outgoing track. You can also mix consecutive tracks from the same album. This replaces the previous loop mix.",
+          "Karaoke retries its speed check and offers vocals-only controls on supported devices that cannot run the full stem model. Existing devices are timed again once.",
+          "When an add-on asks for a long wait, search and playback can move on to another source."
+        ]
+      },
+      {
+        "heading": "Home, Library and accounts",
+        "items": [
+          "Jump to Playlists, Albums or Artists from Library. Search, sort and switch between a list and a grid on the Playlists and Albums Show all pages. The list opens by default.",
+          "Home categories use rounded buttons. From December 1 through January 6, tap the Santa hat on the Krystra Music logo for snowfall and a Christmas playlist.",
+          "Added translations for the lock screen, library search and seasonal playlist.",
+          "Discord Rich Presence reconnects with an updated session. Anyone signed in through an earlier build will need to sign in to Discord once more."
         ]
       },
       {

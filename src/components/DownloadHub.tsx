@@ -60,6 +60,13 @@ export function DownloadHub({ selectedBuildId, onSelectBuild, glassEnabled }: Do
 
         <aside aria-labelledby="upgrade-title" className="mx-auto mt-8 max-w-3xl rounded-2xl border border-[var(--accent)]/30 bg-[var(--accent)]/8 p-5">
           <h3 id="upgrade-title" className="font-display font-bold text-[var(--fg)]">
+            Already on v1.1? Install the refresh manually.
+          </h3>
+          <p className="mt-2 text-sm leading-relaxed text-[var(--fg2)]">
+            Download one APK below and open it over your installed copy. Keep Krystra Music installed.
+            The version code stays at 51, so the updater won’t offer this build.
+          </p>
+          <h3 className="font-display mt-4 font-bold text-[var(--fg)]">
             Moving from v1.0? Back up before uninstalling.
           </h3>
           <p className="mt-2 text-sm leading-relaxed text-[var(--fg2)]">
@@ -153,7 +160,8 @@ export function DownloadHub({ selectedBuildId, onSelectBuild, glassEnabled }: Do
           <div className="mt-6 grid grid-cols-1 gap-4 border-t border-white/10 pt-6 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <div className="mb-2 flex items-center justify-between text-xs font-mono-code text-[var(--fg3)]">
-                <span>SHA-256 DIGEST</span>
+                <a href={KRYSTRA_META.checksumsUrl} target="_blank" rel="noreferrer"
+                  className="text-[var(--accent)] hover:underline">SHA-256 CHECKSUMS</a>
                 <button
                   type="button"
                   onClick={() => copyText('hash', selected.sha256)}

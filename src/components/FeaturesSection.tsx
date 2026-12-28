@@ -121,7 +121,7 @@ export function FeaturesSection() {
               </span>
             </h2>
             <p className="mt-4 text-base text-[var(--fg2)]">
-              Explore lossless sources, JamesDSP presets and privacy controls, or browse by category.
+              Explore lock screen playback, smart buffering, Library search and JamesDSP, or browse by category.
             </p>
           </div>
 

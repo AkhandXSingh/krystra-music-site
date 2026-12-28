@@ -66,7 +66,7 @@ export function Hero({
           </p>
 
           <button type="button" onClick={() => onScrollTo('#gallery')} className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-left text-sm font-semibold text-[var(--accent)] hover:underline">
-            Explore v1.1 · JamesDSP and lossless audio <ArrowDownRight className="h-4 w-4 shrink-0" />
+            Explore v1.1 · Lock screen player and smart buffering <ArrowDownRight className="h-4 w-4 shrink-0" />
           </button>
 
           {/* CTA pills */}
@@ -134,8 +134,8 @@ export function Hero({
             {/* Left tilted phone: Album view */}
             <div className="float-slow-delay absolute left-0 top-10 z-10 w-[44%] max-w-[205px] -rotate-8 rounded-[28px] border border-white/14 bg-[#09060c] p-1.5 shadow-[0_30px_70px_rgba(0,0,0,0.65)] transition-transform duration-500 hover:-translate-y-2 hover:-rotate-4 sm:left-2">
               <img
-                src="/images/album-local.png"
-                alt="Krystra Music local album view"
+                src="/images/v11-home-season.png"
+                alt="Krystra Music Home with seasonal artwork and category filters"
                 className="aspect-[9/20] w-full rounded-[22px] object-cover object-top"
               />
             </div>
@@ -144,16 +144,16 @@ export function Hero({
             <div className="float-slow-delay absolute right-0 top-14 z-10 w-[44%] max-w-[205px] rotate-8 rounded-[28px] border border-white/14 bg-[#09060c] p-1.5 shadow-[0_30px_70px_rgba(0,0,0,0.65)] transition-transform duration-500 hover:-translate-y-2 hover:rotate-4 sm:right-2">
               <img
                 src="/images/v11-jamesdsp.png"
-                alt="JamesDSP controls in the Krystra Music v1.1"
+                alt="JamesDSP controls in Krystra Music v1.1"
                 className="aspect-[9/20] w-full rounded-[22px] object-cover object-top"
               />
             </div>
 
-            {/* Center hero phone: Now Playing */}
+            {/* Lock screen player */}
             <div className="orb-border float-slow relative z-20 w-[52%] max-w-[244px] rounded-[34px] bg-[#0a060f] p-2 shadow-[0_36px_90px_rgba(0,0,0,0.82)]">
               <img
-                src="/images/player.png"
-                alt="Krystra Music Now Playing screen playing After the Rain"
+                src="/images/v11-lock-player.png"
+                alt="Krystra Music lock screen player with compact clock, artwork and playback controls"
                 className="aspect-[9/20] w-full rounded-[27px] object-cover object-top"
               />
             </div>

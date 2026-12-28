@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, Expand, X } from 'lucide-react';
-import { GALLERY_ITEMS } from '../data/krystra';
+import { GALLERY_ITEMS, KRYSTRA_META } from '../data/krystra';
 
 const CATEGORIES = ['All', 'v1.1', 'Player', 'Sound', 'Lyrics', 'Library', 'Design', 'System'];
 
@@ -49,7 +49,11 @@ export function GallerySection() {
               Real Android screens.
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-[var(--fg2)]">
-              See eight screens from v1.1 on Android 15. Explore JamesDSP, lossless sources and privacy settings, or browse the v1.0 gallery.
+              See the lock screen player, smart buffering and seasonal Home alongside JamesDSP and lossless audio on Android 15.
+            </p>
+            <p className="mt-2 text-sm text-[var(--fg2)]">
+              <a href={KRYSTRA_META.offlineGalleryUrl} target="_blank" rel="noreferrer"
+                className="text-[var(--accent)] hover:underline">Download all 110 screenshots</a> · Private GitHub access
             </p>
           </div>
 
