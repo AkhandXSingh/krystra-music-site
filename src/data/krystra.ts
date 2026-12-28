@@ -599,7 +599,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "Player",
     "caption": "Control playback, seek or open lyrics without leaving the lock screen.",
     "image": "/images/v11-lock-player.png",
-    "alt": "Lock screen player in Krystra Music on Android 15. Control playback, seek or open lyrics without leaving the lock screen."
+    "alt": "Lock screen player in Krystra Music on Android 17. Control playback, seek or open lyrics without leaving the lock screen."
   },
   {
     "id": "v11-home-season",
@@ -607,7 +607,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "Design",
     "caption": "Tap the Santa hat between December 1 and January 6 to start the Christmas playlist.",
     "image": "/images/v11-home-season.png",
-    "alt": "Seasonal Home in Krystra Music on Android 15. Tap the Santa hat between December 1 and January 6 to start the Christmas playlist."
+    "alt": "Seasonal Home in Krystra Music on Android 17. Tap the Santa hat between December 1 and January 6 to start the Christmas playlist."
   },
   {
     "id": "v11-buffering",
@@ -615,7 +615,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "Player",
     "caption": "Keep a temporary copy as you listen for smoother seeking and short network interruptions.",
     "image": "/images/v11-buffering.png",
-    "alt": "Smart track buffering in Krystra Music on Android 15. Keep a temporary copy as you listen for smoother seeking and short network interruptions."
+    "alt": "Smart track buffering in Krystra Music on Android 17. Keep a temporary copy as you listen for smoother seeking and short network interruptions."
   },
   {
     "id": "v11-lock-settings",
@@ -623,7 +623,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "System",
     "caption": "Choose a large or compact clock and decide when artwork plays.",
     "image": "/images/v11-lock-settings.png",
-    "alt": "Lock screen settings in Krystra Music on Android 15. Choose a large or compact clock and decide when artwork plays."
+    "alt": "Lock screen settings in Krystra Music on Android 17. Choose a large or compact clock and decide when artwork plays."
   },
   {
     "id": "v11-sources",
@@ -631,7 +631,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "Playback",
     "caption": "Set the order for Tidal Hi-Fi and Krystra Music Hi-Res Lossless.",
     "image": "/images/v11-sources.png",
-    "alt": "Krystra Music on Android 15. Set the order for Tidal Hi-Fi and Krystra Music Hi-Res Lossless."
+    "alt": "Krystra Music on Android 17. Set the order for Tidal Hi-Fi and Krystra Music Hi-Res Lossless."
   },
   {
     "id": "v11-jamesdsp",
@@ -639,7 +639,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "Sound",
     "caption": "Choose effects and equalizers, then save the sound as a preset.",
     "image": "/images/v11-jamesdsp.png",
-    "alt": "Krystra Music on Android 15. Choose effects and equalizers, then save the sound as a preset."
+    "alt": "Krystra Music on Android 17. Choose effects and equalizers, then save the sound as a preset."
   },
   {
     "id": "v11-parametric-eq",
@@ -647,7 +647,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "Sound",
     "caption": "Adjust preamp gain and individual bands or import an EqualizerAPO profile.",
     "image": "/images/v11-parametric-eq.png",
-    "alt": "Krystra Music on Android 15. Adjust preamp gain and individual bands or import an EqualizerAPO profile."
+    "alt": "Krystra Music on Android 17. Adjust preamp gain and individual bands or import an EqualizerAPO profile."
   },
   {
     "id": "v11-privacy",
@@ -655,7 +655,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "System",
     "caption": "Pause listening or search history independently and block screenshots.",
     "image": "/images/v11-privacy.png",
-    "alt": "Krystra Music on Android 15. Pause listening or search history independently and block screenshots."
+    "alt": "Krystra Music on Android 17. Pause listening or search history independently and block screenshots."
   },
   {
     "id": "v11-glass-intensity",
@@ -663,7 +663,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "Design",
     "caption": "Adjust the strength of Liquid Glass from 0% to 150%.",
     "image": "/images/v11-glass-intensity.png",
-    "alt": "Krystra Music on Android 15. Adjust the strength of Liquid Glass from 0% to 150%."
+    "alt": "Krystra Music on Android 17. Adjust the strength of Liquid Glass from 0% to 150%."
   },
   {
     "id": "v11-dynamic-bass",
@@ -671,7 +671,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "Sound",
     "caption": "Set the maximum gain for dynamic bass boost.",
     "image": "/images/v11-dynamic-bass.png",
-    "alt": "Krystra Music on Android 15. Set the maximum gain for dynamic bass boost."
+    "alt": "Krystra Music on Android 17. Set the maximum gain for dynamic bass boost."
   },
   {
     "id": "v11-tidal",
@@ -679,7 +679,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "Library",
     "caption": "Connect a TIDAL library through a browser with a registered public client ID.",
     "image": "/images/v11-tidal.png",
-    "alt": "Krystra Music on Android 15. Connect a TIDAL library through a browser with a registered public client ID."
+    "alt": "Krystra Music on Android 17. Connect a TIDAL library through a browser with a registered public client ID."
   },
   {
     "id": "v11-heart",
@@ -687,130 +687,865 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "category": "Player",
     "caption": "See the heart animation when you like a track in the player.",
     "image": "/images/v11-heart.png",
-    "alt": "Krystra Music on Android 15. See the heart animation when you like a track in the player."
+    "alt": "Krystra Music on Android 17. See the heart animation when you like a track in the player."
   },
   {
-    id: 'player',
-    title: 'Now Playing',
-    category: 'Player',
-    caption: 'Swipe-responsive player tinted directly from the track cover with quick access to lyrics, queue, and cast.',
-    image: '/images/player.png',
-    alt: 'Krystra Music Now Playing screen playing After the Rain',
+    "id": "player",
+    "title": "Now Playing",
+    "category": "Player",
+    "caption": "Swipe-responsive player tinted directly from the track cover with quick access to lyrics, queue, and cast.",
+    "image": "/images/player.png",
+    "alt": "Krystra Music Now Playing screen playing After the Rain"
   },
   {
-    id: 'eightd',
-    title: '8D Audio Radar',
-    category: 'Sound',
-    caption: 'Circular stereo rotation visualizer with Chill, Balanced, and Extreme presets plus speed, depth, and reverb.',
-    image: '/images/eightd.png',
-    alt: 'Krystra Music 8D Audio Sound Effects screen',
+    "id": "eightd",
+    "title": "8D Audio Radar",
+    "category": "Sound",
+    "caption": "Circular stereo rotation visualizer with Chill, Balanced, and Extreme presets plus speed, depth, and reverb.",
+    "image": "/images/eightd.png",
+    "alt": "Krystra Music 8D Audio Sound Effects screen"
   },
   {
-    id: 'eq',
-    title: '7-Band Equalizer',
-    category: 'Sound',
-    caption: 'Dynamic and Manual EQ from 60 Hz to 14 kHz with instant preset switching and L/R stereo balance.',
-    image: '/images/eq-curve.png',
-    alt: 'Krystra Music 7-band equalizer screen with Electronic preset',
+    "id": "eq-curve",
+    "title": "7-Band Equalizer",
+    "category": "Sound",
+    "caption": "Dynamic and Manual EQ from 60 Hz to 14 kHz with instant preset switching and L/R stereo balance.",
+    "image": "/images/eq-curve.png",
+    "alt": "Krystra Music 7-band equalizer screen with Electronic preset"
   },
   {
-    id: 'reverb',
-    title: 'Reverb & Speed',
-    category: 'Sound',
-    caption: 'Acoustic room simulation (Room, Studio, Bathroom, Plate, Concert) paired with Slowed + Reverb and Nightcore.',
-    image: '/images/reverb.png',
-    alt: 'Krystra Music Reverb and Speed & Pitch controls',
+    "id": "reverb",
+    "title": "Reverb & Speed",
+    "category": "Sound",
+    "caption": "Acoustic room simulation (Room, Studio, Bathroom, Plate, Concert) paired with Slowed + Reverb and Nightcore.",
+    "image": "/images/reverb.png",
+    "alt": "Krystra Music Reverb and Speed & Pitch controls"
   },
   {
-    id: 'synced',
-    title: 'Synchronized Lyrics',
-    category: 'Lyrics',
-    caption: 'Time-synced lines glow as they play over an artwork-tinted backdrop with one-tap sharing.',
-    image: '/images/synced.png',
-    alt: 'Krystra Music synchronized lyrics view',
+    "id": "synced",
+    "title": "Synchronized Lyrics",
+    "category": "Lyrics",
+    "caption": "Time-synced lines glow as they play over an artwork-tinted backdrop with one-tap sharing.",
+    "image": "/images/synced.png",
+    "alt": "Krystra Music synchronized lyrics view"
   },
   {
-    id: 'card-flat',
-    title: 'Lyric Share Card',
-    category: 'Lyrics',
-    caption: 'Pick your favorite lines and export them as a crisp cover-matched image card with optional watermark.',
-    image: '/images/card-flat.png',
-    alt: 'Krystra Music lyric share card creator',
+    "id": "card-flat",
+    "title": "Lyric Share Card",
+    "category": "Lyrics",
+    "caption": "Pick your favorite lines and export them as a crisp cover-matched image card with optional watermark.",
+    "image": "/images/card-flat.png",
+    "alt": "Krystra Music lyric share card creator"
   },
   {
-    id: 'card-story',
-    title: 'Vertical Story Card',
-    category: 'Lyrics',
-    caption: 'Convert any selected verse into a vertical story layout ready for sharing in seconds.',
-    image: '/images/card-story.png',
-    alt: 'Krystra Music vertical lyric story card',
+    "id": "card-story",
+    "title": "Vertical Story Card",
+    "category": "Lyrics",
+    "caption": "Convert any selected verse into a vertical story layout ready for sharing in seconds.",
+    "image": "/images/card-story.png",
+    "alt": "Krystra Music vertical lyric story card"
   },
   {
-    id: 'album',
-    title: 'Local Album View',
-    category: 'Library',
-    caption: 'Deep plum artwork gradients, quick Play and Shuffle pills, and clean tracklists for offline albums.',
-    image: '/images/album-local.png',
-    alt: 'Krystra Music local album view for City Lights',
+    "id": "album-local",
+    "title": "Local Album View",
+    "category": "Library",
+    "caption": "Deep plum artwork gradients, quick Play and Shuffle pills, and clean tracklists for offline albums.",
+    "image": "/images/album-local.png",
+    "alt": "Krystra Music local album view for City Lights"
   },
   {
-    id: 'local',
-    title: 'Local Library Hub',
-    category: 'Library',
-    caption: 'Jump between Songs, Artists, Albums, Playlists, and Folders without signing in to any account.',
-    image: '/images/local-albums.png',
-    alt: 'Krystra Music local music library tabs',
+    "id": "local-albums",
+    "title": "Local Library Hub",
+    "category": "Library",
+    "caption": "Jump between Songs, Artists, Albums, Playlists, and Folders without signing in to any account.",
+    "image": "/images/local-albums.png",
+    "alt": "Krystra Music local music library tabs"
   },
   {
-    id: 'appearance',
-    title: 'Liquid Glass & Motion',
-    category: 'Design',
-    caption: 'Fine-tune System/Light/Dark themes, Liquid Glass refraction, progressive blur, and Reduce Animation.',
-    image: '/images/appearance.png',
-    alt: 'Krystra Music Appearance settings showing Liquid Glass toggle',
+    "id": "appearance",
+    "title": "Liquid Glass & Motion",
+    "category": "Design",
+    "caption": "Fine-tune System/Light/Dark themes, Liquid Glass refraction, progressive blur, and Reduce Animation.",
+    "image": "/images/appearance.png",
+    "alt": "Krystra Music Appearance settings showing Liquid Glass toggle"
   },
   {
-    id: 'fonts',
-    title: 'Offline Font Switcher',
-    category: 'Design',
-    caption: 'Preview all six bundled fonts offline—Default, Legacy, Lucida Handwriting, Segoe Script, Nunito, and Comfortaa.',
-    image: '/images/fonts.png',
-    alt: 'Krystra Music offline Font selector',
+    "id": "fonts",
+    "title": "Offline Font Switcher",
+    "category": "Design",
+    "caption": "Preview all six bundled fonts offline—Default, Legacy, Lucida Handwriting, Segoe Script, Nunito, and Comfortaa.",
+    "image": "/images/fonts.png",
+    "alt": "Krystra Music offline Font selector"
   },
   {
-    id: 'comfortaa-player',
-    title: 'Comfortaa Theme',
-    category: 'Design',
-    caption: 'Now Playing styled in Comfortaa showing how typography shifts the mood across the entire player.',
-    image: '/images/player-comfortaa.png',
-    alt: 'Krystra Music Now Playing with Comfortaa font enabled',
+    "id": "player-comfortaa",
+    "title": "Comfortaa Theme",
+    "category": "Design",
+    "caption": "Now Playing styled in Comfortaa showing how typography shifts the mood across the entire player.",
+    "image": "/images/player-comfortaa.png",
+    "alt": "Krystra Music Now Playing with Comfortaa font enabled"
   },
   {
-    id: 'replay',
-    title: 'Replay History',
-    category: 'Library',
-    caption: 'Track your listening patterns across Weekly, Monthly, Yearly, and Lifetime windows—kept locally.',
-    image: '/images/replay.png',
-    alt: 'Krystra Music Replay history periods',
+    "id": "replay",
+    "title": "Replay History",
+    "category": "Library",
+    "caption": "Track your listening patterns across Weekly, Monthly, Yearly, and Lifetime windows—kept locally.",
+    "image": "/images/replay.png",
+    "alt": "Krystra Music Replay history periods"
   },
   {
-    id: 'update',
-    title: 'In-App GitHub Updater',
-    category: 'System',
-    caption: 'Connect a read-only GitHub token to check private releases with full SHA-256 and signature verification.',
-    image: '/images/update.png',
-    alt: 'Krystra Music in-app Update settings screen',
+    "id": "update",
+    "title": "In-App GitHub Updater",
+    "category": "System",
+    "caption": "Connect a read-only GitHub token to check private releases with full SHA-256 and signature verification.",
+    "image": "/images/update.png",
+    "alt": "Krystra Music in-app Update settings screen"
   },
   {
-    id: 'sections',
-    title: 'Clean Settings Hub',
-    category: 'System',
-    caption: 'Every control organized logically from Downloads and Playback to Storage, Backup, and Language.',
-    image: '/images/sections.png',
-    alt: 'Krystra Music Settings overview screen',
+    "id": "sections",
+    "title": "Clean Settings Hub",
+    "category": "System",
+    "caption": "Every control organized logically from Downloads and Playback to Storage, Backup, and Language.",
+    "image": "/images/sections.png",
+    "alt": "Krystra Music Settings overview screen"
   },
+  {
+    "id": "output",
+    "title": "Audio output",
+    "category": "Sound",
+    "caption": "Switch playback devices and inspect the active PCM format and sample rate.",
+    "image": "/images/output.png",
+    "alt": "Audio output in Krystra Music on Android 17."
+  },
+  {
+    "id": "pipeline",
+    "title": "Audio pipeline",
+    "category": "Sound",
+    "caption": "Check the live signal path from decoder and resampler to output.",
+    "image": "/images/pipeline.png",
+    "alt": "Audio pipeline in Krystra Music on Android 17."
+  },
+  {
+    "id": "timer",
+    "title": "Sleep timer",
+    "category": "Player",
+    "caption": "Pause playback after the current track, a preset duration or a custom countdown with fade-out.",
+    "image": "/images/timer.png",
+    "alt": "Sleep timer in Krystra Music on Android 17."
+  },
+  {
+    "id": "info",
+    "title": "Song info",
+    "category": "Player",
+    "caption": "Inspect album, release date, plays, likes and metadata directly from the player.",
+    "image": "/images/info.png",
+    "alt": "Song info in Krystra Music on Android 17."
+  },
+  {
+    "id": "player-actions",
+    "title": "Player quick actions",
+    "category": "Player",
+    "caption": "Like, convert to video, add to a playlist, start radio or inspect song info.",
+    "image": "/images/player-actions.png",
+    "alt": "Player quick actions in Krystra Music on Android 17."
+  },
+  {
+    "id": "player-options",
+    "title": "More playback options",
+    "category": "Player",
+    "caption": "Open the sleep timer, lyrics offset, copy log and queue tools from Now Playing.",
+    "image": "/images/player-options.png",
+    "alt": "More playback options in Krystra Music on Android 17."
+  },
+  {
+    "id": "lyric-actions",
+    "title": "Select a lyric line",
+    "category": "Lyrics",
+    "caption": "Highlight lines in synced lyrics to copy or share as a card or story.",
+    "image": "/images/lyric-actions.png",
+    "alt": "Select a lyric line in Krystra Music on Android 17."
+  },
+  {
+    "id": "card-apple",
+    "title": "Apple-style lyric card",
+    "category": "Player",
+    "caption": "Preview a clean Apple-style lyric share card with cover art and Krystra branding.",
+    "image": "/images/card-apple.png",
+    "alt": "Apple-style lyric card in Krystra Music on Android 17."
+  },
+  {
+    "id": "card-spotify",
+    "title": "Spotify-style lyric card",
+    "category": "Player",
+    "caption": "Preview a Spotify-style lyric share card ready to save or share.",
+    "image": "/images/card-spotify.png",
+    "alt": "Spotify-style lyric card in Krystra Music on Android 17."
+  },
+  {
+    "id": "home-comfortaa",
+    "title": "Home in Comfortaa",
+    "category": "Design",
+    "caption": "Home in Comfortaa screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/home-comfortaa.png",
+    "alt": "Home in Comfortaa in Krystra Music on Android 17."
+  },
+  {
+    "id": "playing-8d",
+    "title": "8D Audio during playback",
+    "category": "Design",
+    "caption": "8D Audio during playback screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/playing-8d.png",
+    "alt": "8D Audio during playback in Krystra Music on Android 17."
+  },
+  {
+    "id": "welcome",
+    "title": "Welcome and display name",
+    "category": "Library",
+    "caption": "Welcome and display name screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/welcome.png",
+    "alt": "Welcome and display name in Krystra Music on Android 17."
+  },
+  {
+    "id": "connect-start",
+    "title": "Optional YouTube sign-in",
+    "category": "Library",
+    "caption": "Optional YouTube sign-in screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/connect-start.png",
+    "alt": "Optional YouTube sign-in in Krystra Music on Android 17."
+  },
+  {
+    "id": "main",
+    "title": "Home and mood mixes",
+    "category": "Library",
+    "caption": "Home and mood mixes screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/main.png",
+    "alt": "Home and mood mixes in Krystra Music on Android 17."
+  },
+  {
+    "id": "library",
+    "title": "Library",
+    "category": "Library",
+    "caption": "Library screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/library.png",
+    "alt": "Library in Krystra Music on Android 17."
+  },
+  {
+    "id": "library-play",
+    "title": "Library and listening highlights",
+    "category": "Library",
+    "caption": "Library and listening highlights screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/library-play.png",
+    "alt": "Library and listening highlights in Krystra Music on Android 17."
+  },
+  {
+    "id": "create-filled",
+    "title": "Playlist privacy",
+    "category": "Library",
+    "caption": "Playlist privacy screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/create-filled.png",
+    "alt": "Playlist privacy in Krystra Music on Android 17."
+  },
+  {
+    "id": "import",
+    "title": "Import a Spotify playlist",
+    "category": "Library",
+    "caption": "Import a Spotify playlist screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/import.png",
+    "alt": "Import a Spotify playlist in Krystra Music on Android 17."
+  },
+  {
+    "id": "permission",
+    "title": "Android media permission",
+    "category": "Library",
+    "caption": "Android media permission screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/permission.png",
+    "alt": "Android media permission in Krystra Music on Android 17."
+  },
+  {
+    "id": "downloads",
+    "title": "Downloads",
+    "category": "Library",
+    "caption": "Downloads screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/downloads.png",
+    "alt": "Downloads in Krystra Music on Android 17."
+  },
+  {
+    "id": "local",
+    "title": "Music on this device",
+    "category": "Library",
+    "caption": "Music on this device screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/local.png",
+    "alt": "Music on this device in Krystra Music on Android 17."
+  },
+  {
+    "id": "local-songs",
+    "title": "Song list",
+    "category": "Library",
+    "caption": "Song list screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/local-songs.png",
+    "alt": "Song list in Krystra Music on Android 17."
+  },
+  {
+    "id": "grid",
+    "title": "Artwork grid",
+    "category": "Library",
+    "caption": "Artwork grid screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/grid.png",
+    "alt": "Artwork grid in Krystra Music on Android 17."
+  },
+  {
+    "id": "local-sort",
+    "title": "Sort and change layout",
+    "category": "Library",
+    "caption": "Sort and change layout screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/local-sort.png",
+    "alt": "Sort and change layout in Krystra Music on Android 17."
+  },
+  {
+    "id": "local-search",
+    "title": "Find a track",
+    "category": "Library",
+    "caption": "Find a track screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/local-search.png",
+    "alt": "Find a track in Krystra Music on Android 17."
+  },
+  {
+    "id": "local-artists",
+    "title": "Artists",
+    "category": "Library",
+    "caption": "Artists screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/local-artists.png",
+    "alt": "Artists in Krystra Music on Android 17."
+  },
+  {
+    "id": "album-pos",
+    "title": "Playback options",
+    "category": "Library",
+    "caption": "Playback options screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/album-pos.png",
+    "alt": "Playback options in Krystra Music on Android 17."
+  },
+  {
+    "id": "local-folders",
+    "title": "Music folders",
+    "category": "Library",
+    "caption": "Music folders screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/local-folders.png",
+    "alt": "Music folders in Krystra Music on Android 17."
+  },
+  {
+    "id": "playlist-new",
+    "title": "Create a local playlist",
+    "category": "Library",
+    "caption": "Create a local playlist screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/playlist-new.png",
+    "alt": "Create a local playlist in Krystra Music on Android 17."
+  },
+  {
+    "id": "playlist-made",
+    "title": "Playlists and liked songs",
+    "category": "Library",
+    "caption": "Playlists and liked songs screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/playlist-made.png",
+    "alt": "Playlists and liked songs in Krystra Music on Android 17."
+  },
+  {
+    "id": "local-settings",
+    "title": "Folder and audio filtering",
+    "category": "Library",
+    "caption": "Folder and audio filtering screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/local-settings.png",
+    "alt": "Folder and audio filtering in Krystra Music on Android 17."
+  },
+  {
+    "id": "listen",
+    "title": "Album queue in the mini player",
+    "category": "Player",
+    "caption": "Album queue in the mini player screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/listen.png",
+    "alt": "Album queue in the mini player in Krystra Music on Android 17."
+  },
+  {
+    "id": "queue",
+    "title": "Up next and playback order",
+    "category": "Player",
+    "caption": "Up next and playback order screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/queue.png",
+    "alt": "Up next and playback order in Krystra Music on Android 17."
+  },
+  {
+    "id": "select2",
+    "title": "Select lyrics to share",
+    "category": "Player",
+    "caption": "Select lyrics to share screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/select2.png",
+    "alt": "Select lyrics to share in Krystra Music on Android 17."
+  },
+  {
+    "id": "card2",
+    "title": "Lyrics video preview",
+    "category": "Player",
+    "caption": "Lyrics video preview screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/card2.png",
+    "alt": "Lyrics video preview in Krystra Music on Android 17."
+  },
+  {
+    "id": "fx",
+    "title": "Sound Effects overview",
+    "category": "Sound",
+    "caption": "Sound Effects overview screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/fx.png",
+    "alt": "Sound Effects overview in Krystra Music on Android 17."
+  },
+  {
+    "id": "tune",
+    "title": "Reverb fine tuning",
+    "category": "Sound",
+    "caption": "Reverb fine tuning screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/tune.png",
+    "alt": "Reverb fine tuning in Krystra Music on Android 17."
+  },
+  {
+    "id": "fxbottom",
+    "title": "Playback speed and pitch",
+    "category": "Sound",
+    "caption": "Playback speed and pitch screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/fxbottom.png",
+    "alt": "Playback speed and pitch in Krystra Music on Android 17."
+  },
+  {
+    "id": "speed",
+    "title": "Slowed preset and volume limit",
+    "category": "Sound",
+    "caption": "Slowed preset and volume limit screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/speed.png",
+    "alt": "Slowed preset and volume limit in Krystra Music on Android 17."
+  },
+  {
+    "id": "eq-dynamic",
+    "title": "Dynamic tone control",
+    "category": "Sound",
+    "caption": "Dynamic tone control screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/eq-dynamic.png",
+    "alt": "Dynamic tone control in Krystra Music on Android 17."
+  },
+  {
+    "id": "eq-manual",
+    "title": "Manual seven-band equalizer",
+    "category": "Sound",
+    "caption": "Manual seven-band equalizer screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/eq-manual.png",
+    "alt": "Manual seven-band equalizer in Krystra Music on Android 17."
+  },
+  {
+    "id": "eq-balance",
+    "title": "Balance and system equalizer",
+    "category": "Sound",
+    "caption": "Balance and system equalizer screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/eq-balance.png",
+    "alt": "Balance and system equalizer in Krystra Music on Android 17."
+  },
+  {
+    "id": "presets",
+    "title": "Equalizer presets",
+    "category": "Sound",
+    "caption": "Equalizer presets screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/presets.png",
+    "alt": "Equalizer presets in Krystra Music on Android 17."
+  },
+  {
+    "id": "preset2",
+    "title": "More presets",
+    "category": "Sound",
+    "caption": "More presets screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/preset2.png",
+    "alt": "More presets in Krystra Music on Android 17."
+  },
+  {
+    "id": "settings",
+    "title": "Settings",
+    "category": "System",
+    "caption": "Settings screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/settings.png",
+    "alt": "Settings in Krystra Music on Android 17."
+  },
+  {
+    "id": "find-settings",
+    "title": "Search settings",
+    "category": "System",
+    "caption": "Search settings screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/find-settings.png",
+    "alt": "Search settings in Krystra Music on Android 17."
+  },
+  {
+    "id": "wifi",
+    "title": "Wi-Fi streaming quality",
+    "category": "System",
+    "caption": "Wi-Fi streaming quality screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/wifi.png",
+    "alt": "Wi-Fi streaming quality in Krystra Music on Android 17."
+  },
+  {
+    "id": "mobile",
+    "title": "Mobile streaming quality",
+    "category": "System",
+    "caption": "Mobile streaming quality screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/mobile.png",
+    "alt": "Mobile streaming quality in Krystra Music on Android 17."
+  },
+  {
+    "id": "account",
+    "title": "Account and integrations",
+    "category": "Library",
+    "caption": "Account and integrations screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/account.png",
+    "alt": "Account and integrations in Krystra Music on Android 17."
+  },
+  {
+    "id": "spotify",
+    "title": "Spotify sign-in",
+    "category": "Library",
+    "caption": "Spotify sign-in screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/spotify.png",
+    "alt": "Spotify sign-in in Krystra Music on Android 17."
+  },
+  {
+    "id": "discord",
+    "title": "Discord Rich Presence",
+    "category": "Library",
+    "caption": "Discord Rich Presence screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/discord.png",
+    "alt": "Discord Rich Presence in Krystra Music on Android 17."
+  },
+  {
+    "id": "discord2",
+    "title": "Rich Presence preview",
+    "category": "Library",
+    "caption": "Rich Presence preview screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/discord2.png",
+    "alt": "Rich Presence preview in Krystra Music on Android 17."
+  },
+  {
+    "id": "brainz",
+    "title": "ListenBrainz setup",
+    "category": "Library",
+    "caption": "ListenBrainz setup screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/brainz.png",
+    "alt": "ListenBrainz setup in Krystra Music on Android 17."
+  },
+  {
+    "id": "lastfm",
+    "title": "Last.fm setup",
+    "category": "Library",
+    "caption": "Last.fm setup screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/lastfm.png",
+    "alt": "Last.fm setup in Krystra Music on Android 17."
+  },
+  {
+    "id": "resonance",
+    "title": "Resonance setup",
+    "category": "Library",
+    "caption": "Resonance setup screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/resonance.png",
+    "alt": "Resonance setup in Krystra Music on Android 17."
+  },
+  {
+    "id": "sources",
+    "title": "Source order and fallback",
+    "category": "Library",
+    "caption": "Source order and fallback screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/sources.png",
+    "alt": "Source order and fallback in Krystra Music on Android 17."
+  },
+  {
+    "id": "sources2",
+    "title": "Track length matching",
+    "category": "Library",
+    "caption": "Track length matching screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/sources2.png",
+    "alt": "Track length matching in Krystra Music on Android 17."
+  },
+  {
+    "id": "addon",
+    "title": "Add a source",
+    "category": "Library",
+    "caption": "Add a source screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/addon.png",
+    "alt": "Add a source in Krystra Music on Android 17."
+  },
+  {
+    "id": "webdav",
+    "title": "WebDAV setup",
+    "category": "Library",
+    "caption": "WebDAV setup screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/webdav.png",
+    "alt": "WebDAV setup in Krystra Music on Android 17."
+  },
+  {
+    "id": "smb",
+    "title": "SMB share setup",
+    "category": "Library",
+    "caption": "SMB share setup screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/smb.png",
+    "alt": "SMB share setup in Krystra Music on Android 17."
+  },
+  {
+    "id": "downloads-settings",
+    "title": "Offline downloads and sync",
+    "category": "System",
+    "caption": "Offline downloads and sync screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/downloads-settings.png",
+    "alt": "Offline downloads and sync in Krystra Music on Android 17."
+  },
+  {
+    "id": "download-choice",
+    "title": "Download quality",
+    "category": "System",
+    "caption": "Download quality screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/download-choice.png",
+    "alt": "Download quality in Krystra Music on Android 17."
+  },
+  {
+    "id": "playback",
+    "title": "Playback and output precision",
+    "category": "System",
+    "caption": "Playback and output precision screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/playback.png",
+    "alt": "Playback and output precision in Krystra Music on Android 17."
+  },
+  {
+    "id": "playback2",
+    "title": "Automix and karaoke",
+    "category": "System",
+    "caption": "Automix and karaoke screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/playback2.png",
+    "alt": "Automix and karaoke in Krystra Music on Android 17."
+  },
+  {
+    "id": "playback3",
+    "title": "Haptics, Bluetooth and spatial audio",
+    "category": "System",
+    "caption": "Haptics, Bluetooth and spatial audio screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/playback3.png",
+    "alt": "Haptics, Bluetooth and spatial audio in Krystra Music on Android 17."
+  },
+  {
+    "id": "automix",
+    "title": "Automix performance",
+    "category": "System",
+    "caption": "Automix performance screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/automix.png",
+    "alt": "Automix performance in Krystra Music on Android 17."
+  },
+  {
+    "id": "perfect",
+    "title": "Bit-perfect output",
+    "category": "System",
+    "caption": "Bit-perfect output screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/perfect.png",
+    "alt": "Bit-perfect output in Krystra Music on Android 17."
+  },
+  {
+    "id": "content",
+    "title": "Content preferences",
+    "category": "Design",
+    "caption": "Content preferences screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/content.png",
+    "alt": "Content preferences in Krystra Music on Android 17."
+  },
+  {
+    "id": "home-layout",
+    "title": "Customize Home",
+    "category": "Design",
+    "caption": "Customize Home screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/home-layout.png",
+    "alt": "Customize Home in Krystra Music on Android 17."
+  },
+  {
+    "id": "glass",
+    "title": "Liquid Glass navigation",
+    "category": "Design",
+    "caption": "Liquid Glass navigation screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/glass.png",
+    "alt": "Liquid Glass navigation in Krystra Music on Android 17."
+  },
+  {
+    "id": "glass-player",
+    "title": "Collapsed glass mini player",
+    "category": "Design",
+    "caption": "Collapsed glass mini player screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/glass-player.png",
+    "alt": "Collapsed glass mini player in Krystra Music on Android 17."
+  },
+  {
+    "id": "light",
+    "title": "Light mode",
+    "category": "Design",
+    "caption": "Light mode screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/light.png",
+    "alt": "Light mode in Krystra Music on Android 17."
+  },
+  {
+    "id": "appearance2",
+    "title": "Player theme and artwork",
+    "category": "Design",
+    "caption": "Player theme and artwork screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/appearance2.png",
+    "alt": "Player theme and artwork in Krystra Music on Android 17."
+  },
+  {
+    "id": "appearance3",
+    "title": "Animated covers and lyrics",
+    "category": "Design",
+    "caption": "Animated covers and lyrics screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/appearance3.png",
+    "alt": "Animated covers and lyrics in Krystra Music on Android 17."
+  },
+  {
+    "id": "lyrics-sources",
+    "title": "Lyrics providers",
+    "category": "Design",
+    "caption": "Lyrics providers screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/lyrics-sources.png",
+    "alt": "Lyrics providers in Krystra Music on Android 17."
+  },
+  {
+    "id": "translation",
+    "title": "Translation language",
+    "category": "Design",
+    "caption": "Translation language screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/translation.png",
+    "alt": "Translation language in Krystra Music on Android 17."
+  },
+  {
+    "id": "canvas",
+    "title": "Spotify Canvas setup",
+    "category": "Design",
+    "caption": "Spotify Canvas setup screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/canvas.png",
+    "alt": "Spotify Canvas setup in Krystra Music on Android 17."
+  },
+  {
+    "id": "font-legacy",
+    "title": "Legacy",
+    "category": "Design",
+    "caption": "Legacy screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/font-legacy.png",
+    "alt": "Legacy in Krystra Music on Android 17."
+  },
+  {
+    "id": "font-lucida",
+    "title": "Lucida Handwriting",
+    "category": "Design",
+    "caption": "Lucida Handwriting screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/font-lucida.png",
+    "alt": "Lucida Handwriting in Krystra Music on Android 17."
+  },
+  {
+    "id": "font-segoe",
+    "title": "Segoe Script",
+    "category": "Design",
+    "caption": "Segoe Script screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/font-segoe.png",
+    "alt": "Segoe Script in Krystra Music on Android 17."
+  },
+  {
+    "id": "font-nunito",
+    "title": "Nunito",
+    "category": "Design",
+    "caption": "Nunito screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/font-nunito.png",
+    "alt": "Nunito in Krystra Music on Android 17."
+  },
+  {
+    "id": "font-comfortaa",
+    "title": "Comfortaa",
+    "category": "Design",
+    "caption": "Comfortaa screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/font-comfortaa.png",
+    "alt": "Comfortaa in Krystra Music on Android 17."
+  },
+  {
+    "id": "lucida-list",
+    "title": "Lucida Handwriting selected",
+    "category": "Design",
+    "caption": "Lucida Handwriting selected screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/lucida-list.png",
+    "alt": "Lucida Handwriting selected in Krystra Music on Android 17."
+  },
+  {
+    "id": "segoe-list",
+    "title": "Segoe Script selected",
+    "category": "Design",
+    "caption": "Segoe Script selected screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/segoe-list.png",
+    "alt": "Segoe Script selected in Krystra Music on Android 17."
+  },
+  {
+    "id": "performance",
+    "title": "High performance mode",
+    "category": "System",
+    "caption": "High performance mode screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/performance.png",
+    "alt": "High performance mode in Krystra Music on Android 17."
+  },
+  {
+    "id": "storage",
+    "title": "Storage and cache",
+    "category": "System",
+    "caption": "Storage and cache screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/storage.png",
+    "alt": "Storage and cache in Krystra Music on Android 17."
+  },
+  {
+    "id": "backup",
+    "title": "Backup and Restore",
+    "category": "System",
+    "caption": "Backup and Restore screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/backup.png",
+    "alt": "Backup and Restore in Krystra Music on Android 17."
+  },
+  {
+    "id": "misc",
+    "title": "Player preferences",
+    "category": "System",
+    "caption": "Player preferences screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/misc.png",
+    "alt": "Player preferences in Krystra Music on Android 17."
+  },
+  {
+    "id": "misc2",
+    "title": "Queue history and audio alignment",
+    "category": "System",
+    "caption": "Queue history and audio alignment screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/misc2.png",
+    "alt": "Queue history and audio alignment in Krystra Music on Android 17."
+  },
+  {
+    "id": "language",
+    "title": "App language",
+    "category": "System",
+    "caption": "App language screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/language.png",
+    "alt": "App language in Krystra Music on Android 17."
+  },
+  {
+    "id": "languages",
+    "title": "Language picker",
+    "category": "System",
+    "caption": "Language picker screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/languages.png",
+    "alt": "Language picker in Krystra Music on Android 17."
+  },
+  {
+    "id": "languages2",
+    "title": "More languages",
+    "category": "System",
+    "caption": "More languages screen captured on Android 17 in Krystra Music V1.1-First release.",
+    "image": "/images/languages2.png",
+    "alt": "More languages in Krystra Music on Android 17."
+  }
 ];
-
 export const FAQ_ITEMS = [
   {
     q: 'Do I need to sign in to use Krystra Music?',
