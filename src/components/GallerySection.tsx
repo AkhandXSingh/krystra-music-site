@@ -49,11 +49,11 @@ export function GallerySection() {
               Real Android screens.
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-[var(--fg2)]">
-              See the lock screen player, smart buffering and seasonal Home alongside JamesDSP and lossless audio on Android 15.
+              Browse the new Settings home, compare icon styles and see Your lights in action on Android 15.
             </p>
             <p className="mt-2 text-sm text-[var(--fg2)]">
               <a href={KRYSTRA_META.offlineGalleryUrl} target="_blank" rel="noreferrer"
-                className="text-[var(--accent)] hover:underline">Download all 110 screenshots</a> · Private GitHub access
+                className="text-[var(--accent)] hover:underline">Download all 118 screenshots</a> · Private GitHub access
             </p>
           </div>
 

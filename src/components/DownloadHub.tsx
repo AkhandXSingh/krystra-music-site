@@ -60,11 +60,10 @@ export function DownloadHub({ selectedBuildId, onSelectBuild, glassEnabled }: Do
 
         <aside aria-labelledby="upgrade-title" className="mx-auto mt-8 max-w-3xl rounded-2xl border border-[var(--accent)]/30 bg-[var(--accent)]/8 p-5">
           <h3 id="upgrade-title" className="font-display font-bold text-[var(--fg)]">
-            Already on v1.1? Install the refresh manually.
+            Already on v1.1? Keep your library and settings.
           </h3>
           <p className="mt-2 text-sm leading-relaxed text-[var(--fg2)]">
-            Download one APK below and open it over your installed copy. Keep Krystra Music installed.
-            The version code stays at 51, so the updater won’t offer this build.
+            Install one APK over the beta without uninstalling. Version code 52 uses the same signing key. If you have connected GitHub, you can also open Settings → Update.
           </p>
           <h3 className="font-display mt-4 font-bold text-[var(--fg)]">
             Moving from v1.0? Back up before uninstalling.
@@ -240,7 +239,7 @@ export function DownloadHub({ selectedBuildId, onSelectBuild, glassEnabled }: Do
           </div>
         </div>
 
-        {/* Private Beta Access & Privacy notes */}
+        {/* GitHub Access & Privacy notes */}
         <div className="reveal mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
           <div className="flex items-start gap-4 rounded-2xl border border-white/10 bg-[var(--raised)] p-5">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[var(--accent)]/12 text-[var(--accent)]">
@@ -248,7 +247,7 @@ export function DownloadHub({ selectedBuildId, onSelectBuild, glassEnabled }: Do
             </div>
             <div>
               <h3 className="font-display text-sm font-bold text-[var(--fg)]">
-                Private Beta Downloads
+                GitHub access required
               </h3>
               <p className="mt-1 text-xs leading-relaxed text-[var(--fg2)]">
                 The <code className="font-mono-code text-[var(--fg)]">{KRYSTRA_META.tag}</code>{' '}

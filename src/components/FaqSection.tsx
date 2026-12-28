@@ -14,7 +14,7 @@ export function FaqSection() {
               Good to know before installing.
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[var(--fg2)]">
-              Everything about APK architecture picks, private beta access, audio effects, and
+              Everything about APK architecture picks, GitHub access, audio effects, and
               update verification.
             </p>
           </div>

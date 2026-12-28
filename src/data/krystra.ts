@@ -80,22 +80,22 @@ export interface ChangelogRelease {
   }[];
 }
 
-const releaseAssets = 'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1-Private-beta/';
+const releaseAssets = 'https://github.com/AkhandXSingh/KrystraMusic/releases/download/v1.1/';
 
 export const KRYSTRA_META = {
   name: 'Krystra Music',
-  version: 'v1.1',
-  tag: 'v1.1-Private-beta',
-  releaseDate: 'December 28, 2026',
+  version: 'V1.1-First release',
+  tag: 'v1.1',
+  releaseDate: 'December 29, 2026',
   minAndroid: 'Android 8.0+',
   license: 'GPL-3.0',
   developer: 'Akhand Pratap Singh',
   developerUrl: 'https://github.com/AkhandXSingh',
   repoUrl: 'https://github.com/AkhandXSingh/KrystraMusic',
-  releaseUrl: 'https://github.com/AkhandXSingh/KrystraMusic/releases/tag/v1.1-Private-beta',
+  releaseUrl: 'https://github.com/AkhandXSingh/KrystraMusic/releases/tag/v1.1',
   issuesUrl: 'https://github.com/AkhandXSingh/KrystraMusic/issues',
   checksumsUrl: releaseAssets + 'SHA256SUMS.txt',
-  offlineGalleryUrl: releaseAssets + 'Krystra-Music-v1.1-Private-beta-Gallery.zip',
+  offlineGalleryUrl: releaseAssets + 'Krystra-Music-V1.1-First-release-Gallery.zip',
   galleryUrl: 'https://github.com/AkhandXSingh/KrystraMusic/blob/main/docs/GALLERY.md',
   changelogUrl: 'https://github.com/AkhandXSingh/KrystraMusic/blob/main/CHANGELOG.md',
   siteRepoUrl: 'https://github.com/AkhandXSingh/krystra-music-site',
@@ -107,42 +107,42 @@ export const APK_BUILDS: ApkBuild[] = [
     id: 'universal',
     label: 'Universal',
     arch: 'All ABIs',
-    size: '73.5 MB',
-    fileName: 'Krystra-Music-v1.1-Private-beta-universal.apk',
+    size: '73.6 MB',
+    fileName: 'Krystra-Music-V1.1-First-release-universal.apk',
     bestFor: 'Works on every supported Android 8.0+ phone, tablet, or emulator. Pick this if unsure.',
     recommended: true,
-    sha256: '67828e26d0a7f8cbbe07e03fcd8babef042856e8ad73176e9db346dcc65de2a9',
-    downloadUrl: releaseAssets + 'Krystra-Music-v1.1-Private-beta-universal.apk',
+    sha256: '252e088dc2c9fb060fe76e6661fad46ebcd9cc9bb633471477ca51eddb681b6f',
+    downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release-universal.apk',
   },
   {
     id: 'arm64',
     label: 'arm64-v8a',
     arch: '64-bit ARM',
-    size: '36.1 MB',
-    fileName: 'Krystra-Music-v1.1-Private-beta_arm64-v8a.apk',
+    size: '36.2 MB',
+    fileName: 'Krystra-Music-V1.1-First-release_arm64-v8a.apk',
     bestFor: 'Best size-to-speed pick for modern Android phones and tablets made in the last 7 years.',
-    sha256: '8f94d8855cfb3bc549d30dcb144223b8368c4a4d08bf7c2b841c78809e3b0eb8',
-    downloadUrl: releaseAssets + 'Krystra-Music-v1.1-Private-beta_arm64-v8a.apk',
+    sha256: '4cb6e103bee6ac0f7fce529b26ea964a16c8a3124bbc579f91383e074b216963',
+    downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release_arm64-v8a.apk',
   },
   {
     id: 'armv7',
     label: 'armeabi-v7a',
     arch: '32-bit ARM',
-    size: '29.9 MB',
-    fileName: 'Krystra-Music-v1.1-Private-beta_armeabi-v7a.apk',
+    size: '30.1 MB',
+    fileName: 'Krystra-Music-V1.1-First-release_armeabi-v7a.apk',
     bestFor: 'Smallest download tailored for older 32-bit ARM Android phones and lightweight hardware.',
-    sha256: 'a672612b41cb927d1bae8a4c2042c148a6a7aaef637ba0d1e286fe2f3b569a42',
-    downloadUrl: releaseAssets + 'Krystra-Music-v1.1-Private-beta_armeabi-v7a.apk',
+    sha256: '5c5d68278c7b6cf323427dc47c55a60d8587b54e94e46101a42ff7169db8382a',
+    downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release_armeabi-v7a.apk',
   },
   {
     id: 'x86_64',
     label: 'x86_64',
     arch: '64-bit Intel/AMD',
-    size: '38.4 MB',
-    fileName: 'Krystra-Music-v1.1-Private-beta_x86_64.apk',
+    size: '38.6 MB',
+    fileName: 'Krystra-Music-V1.1-First-release_x86_64.apk',
     bestFor: 'Built for Android emulators, Chromebooks, and Intel/AMD-based Android tablets.',
-    sha256: '1fec730d3430594af1e876c443906a5b1f573264838f3822a8765f4d5cacfdac',
-    downloadUrl: releaseAssets + 'Krystra-Music-v1.1-Private-beta_x86_64.apk',
+    sha256: 'f3235fb906745505b1eb3b6a582335de79b6187d9c4bb9eb5db15aa212174c9d',
+    downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release_x86_64.apk',
   },
 ];
 
@@ -270,6 +270,27 @@ export const MARQUEE_ITEMS = [
 ];
 
 export const FEATURES: FeatureItem[] = [
+  {
+    "title": "Illustrated Settings",
+    "description": "Open Playback, Sources or Appearance from illustrated tiles. Find any option by name, even when larger text changes the layout.",
+    "category": "Lyrics & Design",
+    "iconName": "sliders",
+    "newInV11": true
+  },
+  {
+    "title": "Icon style",
+    "description": "Try Prism, Cupertino, Facet, Dots or Classic. Preview each weight and fill, choose a corner style, or swap hearts for stars.",
+    "category": "Lyrics & Design",
+    "iconName": "sparkles",
+    "newInV11": true
+  },
+  {
+    "title": "Your lights",
+    "description": "Follow the album cover, choose a palette or mix two to seven colors of your own. Try Smooth or Bands on progress bars, tabs and switches.",
+    "category": "Lyrics & Design",
+    "iconName": "palette",
+    "newInV11": true
+  },
   {
     "title": "Lock Screen Player",
     "description": "Choose a large or compact clock, follow lyrics and control playback over the Android lock screen.",
@@ -509,6 +530,70 @@ export const FEATURES: FeatureItem[] = [
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
+    "id": "v11-first-settings",
+    "title": "Settings home",
+    "category": "System",
+    "caption": "Find Appearance, Playback and the other settings on illustrated tiles.",
+    "image": "/images/v11-first-settings.png",
+    "alt": "Settings home in Krystra Music. Find Appearance, Playback and the other settings on illustrated tiles."
+  },
+  {
+    "id": "v11-first-icons",
+    "title": "Icon style",
+    "category": "Design",
+    "caption": "Compare five icon packs and customize fill, weight, corners and likes.",
+    "image": "/images/v11-first-icons.png",
+    "alt": "Icon style in Krystra Music. Compare five icon packs and customize fill, weight, corners and likes."
+  },
+  {
+    "id": "v11-first-lights",
+    "title": "Your lights",
+    "category": "Design",
+    "caption": "Preview Spectrum in Bands mode against light and dark surfaces.",
+    "image": "/images/v11-first-lights.png",
+    "alt": "Your lights in Krystra Music. Preview Spectrum in Bands mode against light and dark surfaces."
+  },
+  {
+    "id": "v11-first-mini",
+    "title": "Mini player",
+    "category": "Player",
+    "caption": "Play or pause without leaving Settings. Spectrum colors carry through to the switches and tabs.",
+    "image": "/images/v11-first-mini.png",
+    "alt": "Mini player in Krystra Music. Play or pause without leaving Settings. Spectrum colors carry through to the switches and tabs."
+  },
+  {
+    "id": "v11-first-day",
+    "title": "Light theme",
+    "category": "Design",
+    "caption": "See how the illustrated Settings tiles look in light mode.",
+    "image": "/images/v11-first-day.png",
+    "alt": "Light theme in Krystra Music. See how the illustrated Settings tiles look in light mode."
+  },
+  {
+    "id": "v11-first-search",
+    "title": "Settings search",
+    "category": "System",
+    "caption": "Search for Duotone to jump straight to Icon style.",
+    "image": "/images/v11-first-search.png",
+    "alt": "Settings search in Krystra Music. Search for Duotone to jump straight to Icon style."
+  },
+  {
+    "id": "v11-first-playing",
+    "title": "Now playing",
+    "category": "Player",
+    "caption": "Pause a local Hi-Res Lossless track. The colored seek bar shows progress and the controls stay ring-free.",
+    "image": "/images/v11-first-playing.png",
+    "alt": "Now playing in Krystra Music. Pause a local Hi-Res Lossless track. The colored seek bar shows progress and the controls stay ring-free."
+  },
+  {
+    "id": "v11-first-large",
+    "title": "Larger text",
+    "category": "System",
+    "caption": "At 140% text size on this phone, the Settings tiles switch to a single column.",
+    "image": "/images/v11-first-large.png",
+    "alt": "Larger text in Krystra Music. At 140% text size on this phone, the Settings tiles switch to a single column."
+  },
+  {
     "id": "v11-lock-player",
     "title": "Lock screen player",
     "category": "Player",
@@ -712,7 +797,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: 'update',
     title: 'In-App GitHub Updater',
     category: 'System',
-    caption: 'Connect a read-only GitHub token to check private beta releases with full SHA-256 and signature verification.',
+    caption: 'Connect a read-only GitHub token to check private releases with full SHA-256 and signature verification.',
     image: '/images/update.png',
     alt: 'Krystra Music in-app Update settings screen',
   },
@@ -732,8 +817,8 @@ export const FAQ_ITEMS = [
     a: 'No. To listen right away without an account, open Library → Local music and allow audio file access. Signing in is only needed if you want to browse YouTube Music recommendations or connect personal playlists.',
   },
   {
-    q: 'How do I get the refresh if I already have v1.1?',
-    a: 'Download one APK and open it to install over your current copy. Keep the app installed. The version code stays at 51, so the in-app updater will not offer this refresh.',
+    q: 'Can I update from the v1.1 beta without uninstalling?',
+    a: 'Install one signed APK over your v1.1 beta to keep your library and settings. This release uses the same signing key and raises the version code from 51 to 52. You can also open Settings → Update if you have already connected GitHub.',
   },
   {
     q: 'Can I install v1.1 over v1.0?',
@@ -741,7 +826,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'What changed in v1.1?',
-    a: 'The refresh adds a lock screen player, smart buffering, new Automix transitions, Library search and vocals-only Karaoke. Version 1.1 also includes JamesDSP, Tidal Hi-Fi, Krystra Music Hi-Res Lossless and privacy controls. The new sources are optional and depend on your server, network and audio setup.',
+    a: 'Settings now uses illustrated tiles. In Appearance, try five icon packs and create your own palette with Your lights. The mini player and full player keep the colored seek bar without a ring around play and pause. The release also includes lock screen playback, smart buffering, JamesDSP and optional lossless sources.',
   },
   {
     q: 'Which APK file should I download?',
@@ -749,7 +834,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'Why does the download link ask me to sign in to GitHub?',
-    a: 'Krystra Music is currently distributed as a Private Beta inside the AkhandXSingh/KrystraMusic GitHub repository. Only GitHub accounts with access to that repository can download the APKs or connect a read-only fine-grained token inside Settings → Update.',
+    a: 'The APKs are hosted in the private AkhandXSingh/KrystraMusic repository. Only GitHub accounts with access to that repository can download the APKs or connect a read-only fine-grained token inside Settings → Update.',
   },
   {
     q: 'How does Krystra verify updates before installing?',
@@ -767,22 +852,48 @@ export const FAQ_ITEMS = [
 
 export const CHANGELOG_RELEASES: ChangelogRelease[] = [
   {
-    "version": "v1.1",
-    "tag": "v1.1-Private-beta",
-    "date": "December 28, 2026",
+    "version": "V1.1-First release",
+    "tag": "v1.1",
+    "date": "December 29, 2026",
     "isLatest": true,
-    "headline": "Lock screen player, Smart track buffering, Automix, Library search and lossless audio",
+    "headline": "Illustrated Settings, five icon packs and Your lights color palettes",
     "groups": [
       {
-        "heading": "Installing over v1.1",
+        "heading": "Installing over the v1.1 beta",
         "items": [
-          "Already on v1.1? Download one APK and open it to install over your current copy. Keep the app installed. The version code stays at 51, so the in-app updater will not offer this refresh."
+          "Install one signed APK over your v1.1 beta to keep your library and settings. This release uses the same signing key and raises the version code from 51 to 52. You can also open Settings → Update if you have already connected GitHub."
         ]
       },
       {
         "heading": "Moving from v1.0",
         "items": [
-          "Android requires a fresh install because v1.1 uses a new signing key. In v1.0, go to Settings → Backup and Restore → Export data. Save and check the JSON file outside the app before uninstalling. Keep separate copies of your downloads. Install v1.1, use Import data to restore settings and listening history, then sign in again."
+          "The v1.0 signing key and package differ. Export your data in Settings → Backup and Restore and check the backup outside the app. Save downloaded music separately. Install the new APK, import the backup and reconnect your accounts."
+        ]
+      },
+      {
+        "heading": "Settings",
+        "items": [
+          "The new Settings home groups related controls in illustrated tiles. Appearance, Playback, Downloads, Your Privacy and Update lead each group. The summaries show your current choices.",
+          "Open Audio quality for Wi-Fi, mobile data, Direct Source Stream and Dolby Atmos. Sources also has its own shortcut. Search still looks across every category.",
+          "Installing over the signed private beta keeps your library and preferences. The update checker recognizes this version as stable."
+        ]
+      },
+      {
+        "heading": "Icon style",
+        "items": [
+          "Open Settings → Appearance → Icon style for Outline, Duotone or Filled. Preview Prism, Cupertino, Facet, Dots and Classic, adjust the line weight, or show likes as stars.",
+          "Use rounded or square ends on the line packs. Facet keeps sharp corners and Dots keeps round dots.",
+          "Changes take effect immediately. Restore Krystra icons returns to the original appearance.",
+          "Removed the colored ring from the play and pause buttons in the player, mini players and Your lights preview. The seek bar keeps its selected colors."
+        ]
+      },
+      {
+        "heading": "Your lights",
+        "items": [
+          "Open Settings → Appearance → Your lights to preview colors on light and dark surfaces. Choose a preset, follow the current cover, or use white in dark mode and black in light mode.",
+          "Choose Smooth or Bands for progress bars, tabs and switches. Monochrome also grays the widgets and player backdrop. The color-blind-safe palette is available all year. Harvest and Holiday appear in November and December.",
+          "Create your own palette with two to seven colors, reverse their order, and reuse saved and recent colors. Mix colors with the wheel, RGB, HSL or hex codes, or sample a photo, cover or supported wallpaper.",
+          "Select Krystra default to restore the original look and keep your saved colors."
         ]
       },
       {

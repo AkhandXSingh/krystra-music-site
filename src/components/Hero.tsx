@@ -42,7 +42,7 @@ export function Hero({
               <span className="relative inline-flex h-2 w-2 rounded-full bg-[var(--accent)]" />
             </span>
             <span className="font-mono-code tracking-tight text-[var(--fg)]">
-              {KRYSTRA_META.version} Private Beta
+              {KRYSTRA_META.version}
             </span>
             <span className="text-[var(--fg3)]">•</span>
             <span>{KRYSTRA_META.minAndroid}</span>
@@ -66,7 +66,7 @@ export function Hero({
           </p>
 
           <button type="button" onClick={() => onScrollTo('#gallery')} className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-left text-sm font-semibold text-[var(--accent)] hover:underline">
-            Explore v1.1 · Lock screen player and smart buffering <ArrowDownRight className="h-4 w-4 shrink-0" />
+            Explore v1.1 · Settings, icons and colors <ArrowDownRight className="h-4 w-4 shrink-0" />
           </button>
 
           {/* CTA pills */}
@@ -131,29 +131,29 @@ export function Hero({
         {/* Right 3D phone trio showcase */}
         <div className="relative flex flex-col items-center lg:col-span-6">
           <div className="relative mx-auto flex h-[430px] w-full max-w-[490px] items-center justify-center sm:h-[510px]">
-            {/* Left tilted phone: Album view */}
+            {/* Icon style */}
             <div className="float-slow-delay absolute left-0 top-10 z-10 w-[44%] max-w-[205px] -rotate-8 rounded-[28px] border border-white/14 bg-[#09060c] p-1.5 shadow-[0_30px_70px_rgba(0,0,0,0.65)] transition-transform duration-500 hover:-translate-y-2 hover:-rotate-4 sm:left-2">
               <img
-                src="/images/v11-home-season.png"
-                alt="Krystra Music Home with seasonal artwork and category filters"
+                src="/images/v11-first-icons.png"
+                alt="Icon style in Krystra Music. Compare five icon packs and customize fill, weight, corners and likes."
                 className="aspect-[9/20] w-full rounded-[22px] object-cover object-top"
               />
             </div>
 
-            {/* JamesDSP preview */}
+            {/* Your lights preview */}
             <div className="float-slow-delay absolute right-0 top-14 z-10 w-[44%] max-w-[205px] rotate-8 rounded-[28px] border border-white/14 bg-[#09060c] p-1.5 shadow-[0_30px_70px_rgba(0,0,0,0.65)] transition-transform duration-500 hover:-translate-y-2 hover:rotate-4 sm:right-2">
               <img
-                src="/images/v11-jamesdsp.png"
-                alt="JamesDSP controls in Krystra Music v1.1"
+                src="/images/v11-first-lights.png"
+                alt="Your lights in Krystra Music. Preview Spectrum in Bands mode against light and dark surfaces."
                 className="aspect-[9/20] w-full rounded-[22px] object-cover object-top"
               />
             </div>
 
-            {/* Lock screen player */}
+            {/* Settings home */}
             <div className="orb-border float-slow relative z-20 w-[52%] max-w-[244px] rounded-[34px] bg-[#0a060f] p-2 shadow-[0_36px_90px_rgba(0,0,0,0.82)]">
               <img
-                src="/images/v11-lock-player.png"
-                alt="Krystra Music lock screen player with compact clock, artwork and playback controls"
+                src="/images/v11-first-settings.png"
+                alt="Settings home in Krystra Music. Find Appearance, Playback and the other settings on illustrated tiles."
                 className="aspect-[9/20] w-full rounded-[27px] object-cover object-top"
               />
             </div>
