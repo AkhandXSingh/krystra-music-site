@@ -185,12 +185,12 @@ export function DownloadHub({ selectedBuildId, onSelectBuild, glassEnabled }: Do
             </div>
 
             <div className="lg:col-span-7">
-              <div className="mb-2 flex items-center justify-between gap-2 text-xs font-mono-code text-[var(--fg3)]">
+              <div className="mb-2 flex flex-wrap items-center justify-between gap-2 text-xs font-mono-code text-[var(--fg3)]">
                 <span className="inline-flex items-center gap-1.5">
                   <Terminal className="h-3.5 w-3.5" />
                   <span>VERIFY LOCALLY</span>
                 </span>
-                <div className="flex items-center gap-2">
+                <div className="flex flex-wrap items-center gap-2">
                   <button
                     type="button"
                     onClick={() => setShellTab('unix')}

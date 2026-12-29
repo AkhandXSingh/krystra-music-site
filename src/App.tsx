@@ -26,6 +26,21 @@ export function App() {
 
   const activeMood = ACCENT_MOODS.find((m) => m.id === moodId) ?? ACCENT_MOODS[0];
 
+  // React can mount the gallery after the browser's initial fragment lookup.
+  useEffect(() => {
+    if (window.location.hash !== '#gallery') return;
+    const gallery = document.getElementById('gallery');
+    if (!gallery) return;
+    gallery.scrollIntoView({ behavior: 'instant' });
+    void document.fonts.ready.then(() => {
+      // Font swaps resize the sections above. Leave readers who scrolled away alone.
+      if (gallery.isConnected && window.location.hash === '#gallery' &&
+          Math.abs(gallery.getBoundingClientRect().top) < window.innerHeight / 2) {
+        gallery.scrollIntoView({ behavior: 'instant' });
+      }
+    });
+  }, []);
+
   // Apply live accent CSS variables
   useEffect(() => {
     document.documentElement.style.setProperty('--accent', activeMood.accent);
@@ -80,7 +95,7 @@ export function App() {
     const id = hash.replace(/^#/, '');
     const target = document.getElementById(id);
     if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      target.scrollIntoView({ block: 'start' });
     }
   };
 

@@ -542,7 +542,43 @@ export const FEATURES: FeatureItem[] = [
   },
 ];
 
+export const FEATURED_SCREENS = {
+  home: {
+    "id": "home-caveat",
+    "title": "Home in Caveat",
+    "category": "Design",
+    "caption": "The violet wordmark and Caveat lettering on the dark Home screen.",
+    "image": "/images/home-caveat.png",
+    "alt": "Krystra Music Home in dark mode with the violet wordmark and Caveat lettering."
+  },
+  player: {
+    "id": "player-caveat",
+    "title": "Player in Caveat",
+    "category": "Player",
+    "caption": "Hi-Res Lossless playback with lyrics above the seek bar.",
+    "image": "/images/player-caveat.png",
+    "alt": "Violet Hour playing in Krystra Music with synchronized lyrics and the Hi-Res Lossless indicator."
+  },
+  lyrics: {
+    "id": "lyrics-caveat",
+    "title": "Caveat lyrics",
+    "category": "Lyrics",
+    "caption": "Follow synchronized lyrics using Caveat during playback.",
+    "image": "/images/lyrics-caveat.png",
+    "alt": "Synced lyrics for Violet Hour with the current line highlighted in Caveat."
+  }
+} satisfies Record<string, GalleryItem>;
+
 export const GALLERY_ITEMS: GalleryItem[] = [
+  ...Object.values(FEATURED_SCREENS),
+  {
+    "id": "font-sacramento",
+    "title": "Sacramento",
+    "category": "Design",
+    "caption": "Sacramento selected from eight offline fonts in Appearance.",
+    "image": "/images/font-sacramento.png",
+    "alt": "The Font screen lists all eight offline styles with a checkmark next to Sacramento."
+  },
   {
     "id": "app-info",
     "title": "Violet app icon",
@@ -560,14 +596,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "alt": "Android home screen in Krystra Music on Android 17."
   },
   {
-    "id": "home-caveat",
-    "title": "Home in Caveat",
-    "category": "Design",
-    "caption": "The transparent wordmark above the dark Home screen, with Caveat selected.",
-    "image": "/images/home-caveat.png",
-    "alt": "Home in Caveat in Krystra Music on Android 17."
-  },
-  {
     "id": "home-sacramento-light",
     "title": "Home in Sacramento",
     "category": "Design",
@@ -582,22 +610,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "caption": "Select Caveat in Settings → Appearance → Font for a handwritten look with variable weights.",
     "image": "/images/font-caveat.png",
     "alt": "Caveat in Krystra Music on Android 17."
-  },
-  {
-    "id": "font-sacramento",
-    "title": "Sacramento",
-    "category": "Design",
-    "caption": "Select Sacramento for a connected cursive style. Font descriptions keep their regular typeface.",
-    "image": "/images/font-sacramento.png",
-    "alt": "Sacramento in Krystra Music on Android 17."
-  },
-  {
-    "id": "player-caveat",
-    "title": "Player in Caveat",
-    "category": "Player",
-    "caption": "Caveat on the player with a local Hi-Res Lossless track.",
-    "image": "/images/player-caveat.png",
-    "alt": "Player in Caveat in Krystra Music on Android 17."
   },
   {
     "id": "player-sacramento",
@@ -622,14 +634,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "caption": "The light Appearance page with Sacramento selected.",
     "image": "/images/sacramento-light.png",
     "alt": "Appearance in Sacramento in Krystra Music on Android 17."
-  },
-  {
-    "id": "lyrics-caveat",
-    "title": "Caveat lyrics",
-    "category": "Lyrics",
-    "caption": "Follow synchronized lyrics using Caveat during playback.",
-    "image": "/images/lyrics-caveat.png",
-    "alt": "Caveat lyrics in Krystra Music on Android 17."
   },
   {
     "id": "changelog",

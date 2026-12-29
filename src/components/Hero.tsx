@@ -1,6 +1,6 @@
 import { ArrowDownRight, Download, Headphones, Play, ShieldCheck, Square } from 'lucide-react';
 import { OrbitalCanvas } from './OrbitalCanvas';
-import { APK_BUILDS, KRYSTRA_META } from '../data/krystra';
+import { APK_BUILDS, FEATURED_SCREENS, KRYSTRA_META } from '../data/krystra';
 
 interface HeroProps {
   accentHex: string;
@@ -130,31 +130,38 @@ export function Hero({
 
         {/* Right 3D phone trio showcase */}
         <div className="relative flex flex-col items-center lg:col-span-6">
-          <div className="relative mx-auto flex h-[430px] w-full max-w-[490px] items-center justify-center sm:h-[510px]">
-            {/* Icon style */}
-            <div className="float-slow-delay absolute left-0 top-10 z-10 w-[44%] max-w-[205px] -rotate-8 rounded-[28px] border border-white/14 bg-[#09060c] p-1.5 shadow-[0_30px_70px_rgba(0,0,0,0.65)] transition-transform duration-500 hover:-translate-y-2 hover:-rotate-4 sm:left-2">
+          <div className="relative mx-auto flex w-[96%] max-w-[490px] items-center justify-center">
+            {/* Home with the violet wordmark */}
+            <div className="float-slow-delay absolute left-0 top-[8%] z-10 w-[44%] max-w-[205px] -rotate-8 rounded-[28px] border border-white/14 bg-[#09060c] p-1.5 shadow-[0_30px_70px_rgba(0,0,0,0.65)] transition-transform duration-500 hover:-translate-y-2 hover:-rotate-4 sm:left-2">
               <img
-                src="/images/v11-first-icons.png"
-                alt="Icon style in Krystra Music. Compare five icon packs and customize fill, weight, corners and likes."
-                className="aspect-[9/20] w-full rounded-[22px] object-cover object-top"
+                src={FEATURED_SCREENS.home.image}
+                alt={FEATURED_SCREENS.home.alt}
+                width={1080}
+                height={2340}
+                className="h-auto w-full rounded-[22px]"
               />
             </div>
 
-            {/* Your lights preview */}
-            <div className="float-slow-delay absolute right-0 top-14 z-10 w-[44%] max-w-[205px] rotate-8 rounded-[28px] border border-white/14 bg-[#09060c] p-1.5 shadow-[0_30px_70px_rgba(0,0,0,0.65)] transition-transform duration-500 hover:-translate-y-2 hover:rotate-4 sm:right-2">
+            {/* Synced lyrics */}
+            <div className="float-slow-delay absolute right-0 top-[10%] z-10 w-[44%] max-w-[205px] rotate-8 rounded-[28px] border border-white/14 bg-[#09060c] p-1.5 shadow-[0_30px_70px_rgba(0,0,0,0.65)] transition-transform duration-500 hover:-translate-y-2 hover:rotate-4 sm:right-2">
               <img
-                src="/images/v11-first-lights.png"
-                alt="Your lights in Krystra Music. Preview Spectrum in Bands mode against light and dark surfaces."
-                className="aspect-[9/20] w-full rounded-[22px] object-cover object-top"
+                src={FEATURED_SCREENS.lyrics.image}
+                alt={FEATURED_SCREENS.lyrics.alt}
+                width={1080}
+                height={2340}
+                className="h-auto w-full rounded-[22px]"
               />
             </div>
 
-            {/* Settings home */}
+            {/* Now playing in Caveat */}
             <div className="orb-border float-slow relative z-20 w-[52%] max-w-[244px] rounded-[34px] bg-[#0a060f] p-2 shadow-[0_36px_90px_rgba(0,0,0,0.82)]">
               <img
-                src="/images/v11-first-settings.png"
-                alt="Settings home in Krystra Music. Find Appearance, Playback and the other settings on illustrated tiles."
-                className="aspect-[9/20] w-full rounded-[27px] object-cover object-top"
+                src={FEATURED_SCREENS.player.image}
+                alt={FEATURED_SCREENS.player.alt}
+                width={1080}
+                height={2340}
+                fetchPriority="high"
+                className="h-auto w-full rounded-[27px]"
               />
             </div>
           </div>

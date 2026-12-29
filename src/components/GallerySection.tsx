@@ -130,12 +130,12 @@ export function GallerySection() {
         {/* Horizontal snap gallery */}
         <div
           ref={trackRef}
-          className="no-scrollbar mt-8 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4"
+          className="no-scrollbar mt-6 flex snap-x snap-mandatory gap-5 overflow-x-auto pb-4 pt-2"
         >
           {items.map((item, idx) => (
             <article
               key={item.id}
-              className="group w-[250px] shrink-0 snap-start sm:w-[272px]"
+              className="group w-[250px] shrink-0 snap-start sm:w-[calc((100%-20px)/2)] md:w-[calc((100%-40px)/3)] lg:w-[calc((100%-60px)/4)]"
             >
               <button
                 type="button"
