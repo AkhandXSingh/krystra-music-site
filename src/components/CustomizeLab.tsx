@@ -38,7 +38,7 @@ export function CustomizeLab({
             <span className="font-serif-italic font-normal text-[var(--accent)]">feel yours.</span>
           </h2>
           <p className="mt-4 text-base text-[var(--fg2)]">
-            Preview Krystra’s six offline font styles, test Liquid Glass refraction, and shift the
+            Preview Krystra’s offline font styles, test Liquid Glass refraction, and shift the
             live site accent mood across every button, orb, and glow.
           </p>
 
@@ -106,28 +106,29 @@ export function CustomizeLab({
             </button>
           </div>
 
-          {/* 6 offline font buttons */}
           <div className="mt-7">
             <div className="mb-3 flex items-center gap-2 text-xs font-mono-code uppercase tracking-wider text-[var(--fg3)]">
               <Type className="h-3.5 w-3.5" />
-              <span>6 Bundled Offline Fonts</span>
+              <span>{APP_FONTS.length} Bundled Offline Fonts</span>
             </div>
-            <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
+            <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4">
               {APP_FONTS.map((f) => {
                 const active = f.id === selectedFontId;
                 return (
                   <button
                     key={f.id}
+                    aria-pressed={active}
+                    aria-label={f.name}
                     type="button"
                     onClick={() => setSelectedFontId(f.id)}
-                    className={`rounded-xl border px-3 py-2.5 text-left transition-all cursor-pointer ${
+                    className={`min-w-0 rounded-xl border px-2 py-2.5 text-left transition-all cursor-pointer ${
                       active
                         ? 'border-[var(--accent)] bg-[var(--accent)]/12 text-[var(--fg)]'
                         : 'border-white/10 bg-white/[0.03] text-[var(--fg2)] hover:border-white/25 hover:text-[var(--fg)]'
                     }`}
                   >
                     <div
-                      className="truncate text-sm text-[var(--fg)]"
+                      className="text-base leading-snug text-[var(--fg)]"
                       style={{
                         fontFamily: f.cssFamily,
                         fontWeight: f.fontWeight,
@@ -136,7 +137,7 @@ export function CustomizeLab({
                     >
                       {f.name}
                     </div>
-                    <div className="mt-0.5 truncate text-[10px] text-[var(--fg3)]">
+                    <div className="mt-0.5 text-[10px] text-[var(--fg3)]">
                       {f.description}
                     </div>
                   </button>
@@ -193,23 +194,14 @@ export function CustomizeLab({
               }}
             >
               <div className="flex items-center justify-between">
-                <div className="flex items-center gap-2">
-                  <img
-                    src="/images/logo.png"
-                    alt=""
-                    aria-hidden="true"
-                    className="h-6 w-6 rounded-md object-cover"
-                  />
-                  <span className="font-mono-code text-[11px] font-medium text-white/85">
-                    Krystra Music
-                  </span>
-                </div>
+                <img src="/images/wordmark.png?v=53" alt="Krystra Music" width="132" height="44" className="w-24 rounded-lg bg-[#e5d2fb] px-1" />
                 <span className="rounded-full bg-white/10 px-2.5 py-0.5 font-mono-code text-[10px] text-white/75">
                   {activeFont.name}
                 </span>
               </div>
 
               <div
+                aria-label="Lyrics preview"
                 className={`${cardMode === 'story' ? 'my-auto py-8 text-2xl sm:text-[1.7rem]' : 'my-9 text-2xl sm:text-[1.95rem]'} leading-snug text-white drop-shadow-[0_4px_18px_rgba(0,0,0,0.4)] transition-all duration-300`}
                 style={{
                   fontFamily: activeFont.cssFamily,
@@ -228,7 +220,7 @@ export function CustomizeLab({
 
               <div className="flex items-center gap-3 border-t border-white/12 pt-4">
                 <img
-                  src="/images/logo.png"
+                  src="/images/logo.png?v=53"
                   alt="After the Rain cover"
                   className="h-10 w-10 rounded-lg object-cover ring-1 ring-white/20"
                 />

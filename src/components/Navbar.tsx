@@ -59,14 +59,7 @@ export function Navbar({ route, onNavigate, glassEnabled }: NavbarProps) {
           className="flex shrink-0 items-center gap-2.5 whitespace-nowrap text-left group cursor-pointer"
           aria-label="Krystra Music Home"
         >
-          <img
-            src="/images/logo.png"
-            alt="Krystra Music icon"
-            className="h-8 w-8 shrink-0 rounded-lg object-cover ring-1 ring-white/15 shadow-[0_0_20px_color-mix(in_srgb,var(--accent)_35%,transparent)] transition-transform duration-300 group-hover:scale-105"
-          />
-          <span className="font-display text-base font-bold tracking-tight text-[var(--fg)] sm:text-lg">
-            Krystra <span className="font-serif-italic font-normal text-[var(--accent)]">Music</span>
-          </span>
+          <img src="/images/wordmark.png?v=53" alt="Krystra Music" width="132" height="44" className="w-[132px] rounded-xl bg-[#e5d2fb] px-1 transition-transform duration-300 group-hover:scale-105" />
         </button>
 
         {/* Desktop links */}

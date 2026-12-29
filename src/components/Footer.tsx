@@ -17,14 +17,12 @@ export function Footer({ onNavigate }: FooterProps) {
           <div>
             <div className="flex items-center gap-3">
               <img
-                src="/images/logo.png"
+                src="/images/logo.png?v=53"
                 alt="Krystra Music"
                 className="h-9 w-9 rounded-xl object-cover ring-1 ring-white/15"
               />
               <div>
-                <div className="font-display text-lg font-bold text-[var(--fg)]">
-                  Krystra <span className="font-serif-italic font-normal text-[var(--accent)]">Music</span>
-                </div>
+                <img src="/images/wordmark.png?v=53" alt="Krystra Music" width="132" height="44" className="w-32 rounded-lg bg-[#e5d2fb] px-1" />
                 <div className="text-xs text-[var(--fg3)]">
                   Spatial audio, synced lyrics &amp; local music on Android
                 </div>

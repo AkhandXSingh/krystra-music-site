@@ -66,7 +66,7 @@ export function Hero({
           </p>
 
           <button type="button" onClick={() => onScrollTo('#gallery')} className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-left text-sm font-semibold text-[var(--accent)] hover:underline">
-            Explore v1.1 · Settings, icons and colors <ArrowDownRight className="h-4 w-4 shrink-0" />
+            Explore v1.1 · New artwork and fonts <ArrowDownRight className="h-4 w-4 shrink-0" />
           </button>
 
           {/* CTA pills */}
@@ -167,7 +167,7 @@ export function Hero({
           >
             <div className="flex min-w-0 items-center gap-3">
               <img
-                src="/images/logo.png"
+                src="/images/logo.png?v=53"
                 alt=""
                 aria-hidden="true"
                 className="h-10 w-10 shrink-0 rounded-xl object-cover ring-1 ring-white/15"

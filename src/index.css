@@ -1,5 +1,19 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "Caveat";
+  src: url("/fonts/caveat.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sacramento";
+  src: url("/fonts/sacramento.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
 @property --accent {
   syntax: "<color>";
   inherits: true;
