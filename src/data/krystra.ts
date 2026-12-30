@@ -148,11 +148,18 @@ export const APK_BUILDS: ApkBuild[] = [
 
 export const ACCENT_MOODS: AccentMood[] = [
   {
+    id: 'violet',
+    name: 'Krystra Violet',
+    accent: '#c09bff',
+    hot: '#8f5dff',
+    description: 'The signature Krystra glow',
+  },
+  {
     id: 'sakura',
-    name: 'Krystra Pink',
+    name: 'Pink',
     accent: '#ff85bd',
     hot: '#ff2e93',
-    description: 'The signature Krystra glow',
+    description: 'Soft pink with a bright rose highlight',
   },
   {
     id: 'rose',
@@ -160,13 +167,6 @@ export const ACCENT_MOODS: AccentMood[] = [
     accent: '#ff5ea8',
     hot: '#ff1f6d',
     description: 'High-energy neon magenta',
-  },
-  {
-    id: 'violet',
-    name: 'Velvet Violet',
-    accent: '#c09bff',
-    hot: '#8f5dff',
-    description: 'Late-night synthwave tint',
   },
   {
     id: 'cyan',

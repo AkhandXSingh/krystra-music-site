@@ -194,7 +194,7 @@ export function CustomizeLab({
               }}
             >
               <div className="flex items-center justify-between">
-                <img src="/images/wordmark.png?v=53" alt="Krystra Music" width="132" height="44" className="w-24 rounded-lg bg-[#e5d2fb] px-1" />
+                <img src="/images/wordmark.png?v=53" alt="Krystra Music" width="168" height="56" className="brand-wordmark w-28 shrink-0" />
                 <span className="rounded-full bg-white/10 px-2.5 py-0.5 font-mono-code text-[10px] text-white/75">
                   {activeFont.name}
                 </span>

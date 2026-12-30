@@ -17,7 +17,7 @@ export function App() {
   const [route, setRoute] = useState<'home' | 'changelog'>(() =>
     window.location.pathname === '/changelog' ? 'changelog' : 'home'
   );
-  const [moodId, setMoodId] = useState<string>('sakura');
+  const [moodId, setMoodId] = useState(ACCENT_MOODS[0].id);
   const [glassEnabled, setGlassEnabled] = useState<boolean>(true);
   const [audioPlaying, setAudioPlaying] = useState<boolean>(false);
   const [selectedBuildId, setSelectedBuildId] = useState<

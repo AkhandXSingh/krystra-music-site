@@ -22,7 +22,7 @@ export function Footer({ onNavigate }: FooterProps) {
                 className="h-9 w-9 rounded-xl object-cover ring-1 ring-white/15"
               />
               <div>
-                <img src="/images/wordmark.png?v=53" alt="Krystra Music" width="132" height="44" className="w-32 rounded-lg bg-[#e5d2fb] px-1" />
+                <img src="/images/wordmark.png?v=53" alt="Krystra Music" width="168" height="56" className="brand-wordmark w-40" />
                 <div className="text-xs text-[var(--fg3)]">
                   Spatial audio, synced lyrics &amp; local music on Android
                 </div>

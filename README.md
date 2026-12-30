@@ -4,7 +4,7 @@ Official showcase and download hub for **Krystra Music** (`V1.1-First release`) 
 
 ## Highlights
 
-- **Signature Obsidian-Plum & Sakura Pink Design** — Original layout, orbital audio canvas, Liquid Glass surfaces, and interactive wordmark footer.
+- **Krystra Violet theme** — The transparent Krystra Music wordmark appears in the header, lyric preview and footer. Krystra Violet is the default accent. Pink, Rose Pulse, Glass Cyan and Warm Vinyl are available in Customize.
 - **Interactive Sound Studio** — Built with the Web Audio API (zero copyrighted external audio files):
   - Draggable **8D Audio Orbital Radar** with real stereo panning, rear-field roll-off, rotation speed (`Hz`), spatial depth, and procedural room reverb (`Studio`, `Medium Room`, `Concert Hall`).
   - Live **7-Band Equalizer** (`60 Hz` – `14 kHz`) with real `BiquadFilterNode` curve, presets, and L/R stereo balance.
