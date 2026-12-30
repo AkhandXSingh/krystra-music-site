@@ -66,7 +66,7 @@ export function Hero({
           </p>
 
           <button type="button" onClick={() => onScrollTo('#gallery')} className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-left text-sm font-semibold text-[var(--accent)] hover:underline">
-            Explore v1.1 · New artwork and fonts <ArrowDownRight className="h-4 w-4 shrink-0" />
+            Explore build 56 · Player, lyrics and widgets <ArrowDownRight className="h-4 w-4 shrink-0" />
           </button>
 
           {/* CTA pills */}
@@ -153,7 +153,7 @@ export function Hero({
               />
             </div>
 
-            {/* Now playing in Caveat */}
+            {/* Standard player */}
             <div className="orb-border float-slow relative z-20 w-[52%] max-w-[244px] rounded-[34px] bg-[#0a060f] p-2 shadow-[0_36px_90px_rgba(0,0,0,0.82)]">
               <img
                 src={FEATURED_SCREENS.player.image}

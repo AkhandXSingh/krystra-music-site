@@ -85,7 +85,7 @@ export function CustomizeLab({
                 <div className="text-xs text-[var(--fg3)]">
                   {glassEnabled
                     ? 'Frosted rims & refraction enabled across cards'
-                    : 'Performance mode: solid dark surfaces enabled'}
+                    : 'Solid dark surfaces enabled'}
                 </div>
               </div>
             </div>

@@ -53,7 +53,7 @@ export function GallerySection() {
               Explore Krystra Music.
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-[var(--fg2)]">
-              Browse the signed V1.1-First release on Android 17. Every screen was captured at 1080 × 2340 with a demo music library.
+              Explore 20 new screenshots from build 56 and the wider v1.1 gallery. All screens were captured on Android 17 at 1080 × 2340.
             </p>
             <p className="mt-2 text-sm text-[var(--fg2)]">
               <a href={KRYSTRA_META.offlineGalleryUrl} target="_blank" rel="noreferrer"

@@ -63,7 +63,7 @@ export function DownloadHub({ selectedBuildId, onSelectBuild, glassEnabled }: Do
             Already on v1.1? Keep your library and settings.
           </h3>
           <p className="mt-2 text-sm leading-relaxed text-[var(--fg2)]">
-            Install one signed APK over your existing v1.1 build to keep your library and settings. Version code 53 uses the same signing key as builds 51 and 52.
+            Install one signed APK over your existing v1.1 build to keep your library and settings. Build 56 uses the same signing key as earlier v1.1 builds.
           </p>
           <h3 className="font-display mt-4 font-bold text-[var(--fg)]">
             Moving from v1.0? Back up before uninstalling.

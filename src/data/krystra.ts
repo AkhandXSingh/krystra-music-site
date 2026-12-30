@@ -86,7 +86,7 @@ export const KRYSTRA_META = {
   name: 'Krystra Music',
   version: 'V1.1-First release',
   tag: 'v1.1',
-  releaseDate: 'December 29, 2026',
+  releaseDate: 'December 30, 2026',
   minAndroid: 'Android 8.0+',
   license: 'GPL-3.0',
   developer: 'Akhand Pratap Singh',
@@ -107,41 +107,41 @@ export const APK_BUILDS: ApkBuild[] = [
     id: 'universal',
     label: 'Universal',
     arch: 'All ABIs',
-    size: '75.3 MB',
+    size: '75.8 MB',
     fileName: 'Krystra-Music-V1.1-First-release-universal.apk',
     bestFor: 'Works on every supported Android 8.0+ phone, tablet, or emulator. Pick this if unsure.',
     recommended: true,
-    sha256: '3fe32bc49d492e6ca3255a94e93136a74029c0ed60e7c159b1e81091c74f159c',
+    sha256: '1ae8d9bab19a31acd45c55c40e230bf91a56fff3337e58381d6e686db69a9d53',
     downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release-universal.apk',
   },
   {
     id: 'arm64',
     label: 'arm64-v8a',
     arch: '64-bit ARM',
-    size: '37.9 MB',
+    size: '38.3 MB',
     fileName: 'Krystra-Music-V1.1-First-release_arm64-v8a.apk',
     bestFor: 'Best size-to-speed pick for modern Android phones and tablets made in the last 7 years.',
-    sha256: 'ec0d5a4bb0fd90c63738babaa213cf8b842945e48cd5fb389b69cef4573dc60b',
+    sha256: 'c716fc1397983bb2e9a7623cbb8505eb5c1fea04406afa2ad93298d37e108ee4',
     downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release_arm64-v8a.apk',
   },
   {
     id: 'armv7',
     label: 'armeabi-v7a',
     arch: '32-bit ARM',
-    size: '31.7 MB',
+    size: '32.2 MB',
     fileName: 'Krystra-Music-V1.1-First-release_armeabi-v7a.apk',
     bestFor: 'Smallest download tailored for older 32-bit ARM Android phones and lightweight hardware.',
-    sha256: '04a58364e776751d314fe5c2106e6d4cca697c162b88daaf360ff9e4653088ac',
+    sha256: '2e9ef5d84102407abf19b18ffff3b226b2ab1c2b4f523ec48649099d9b1f7e38',
     downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release_armeabi-v7a.apk',
   },
   {
     id: 'x86_64',
     label: 'x86_64',
     arch: '64-bit Intel/AMD',
-    size: '40.2 MB',
+    size: '40.7 MB',
     fileName: 'Krystra-Music-V1.1-First-release_x86_64.apk',
     bestFor: 'Built for Android emulators, Chromebooks, and Intel/AMD-based Android tablets.',
-    sha256: '1dc6b5de46739baa443d8fdb6c0c96b40f2792dc56d05cab4911794d4a267388',
+    sha256: 'd85db959c409b537d49e7cfd409e791181a5bb702515010457907b8dc7ad39bb',
     downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release_x86_64.apk',
   },
 ];
@@ -193,13 +193,6 @@ export const APP_FONTS: AppFontPreview[] = [
     fontWeight: 600,
   },
   {
-    id: 'legacy',
-    name: 'Legacy',
-    description: 'Tighter classic type',
-    cssFamily: '"Space Grotesk", system-ui, sans-serif',
-    fontWeight: 700,
-  },
-  {
     id: 'lucida',
     name: 'Lucida Handwriting',
     description: 'Slanted handwriting',
@@ -229,11 +222,11 @@ export const APP_FONTS: AppFontPreview[] = [
     fontWeight: 700,
   },
   {
-    id: 'caveat',
-    name: 'Caveat',
-    description: 'Casual handwriting',
-    cssFamily: '"Caveat", cursive',
-    fontWeight: 600,
+    id: 'bellota',
+    name: 'Bellota',
+    description: 'Rounded lettering',
+    cssFamily: '"Bellota", sans-serif',
+    fontWeight: 700,
   },
   {
     id: 'sacramento',
@@ -284,6 +277,13 @@ export const MARQUEE_ITEMS = [
 ];
 
 export const FEATURES: FeatureItem[] = [
+  {
+    title: 'Home Screen Widgets',
+    description: 'Add Curve, Lyrics, Orbit or Matrix from Settings → Miscellaneous → Widgets. Control playback from the Android home screen.',
+    category: 'Lyrics & Design',
+    iconName: 'music',
+    newInV11: true,
+  },
   {
     "title": "Illustrated Settings",
     "description": "Open Playback, Sources or Appearance from illustrated tiles. Find any option by name, even when larger text changes the layout.",
@@ -370,7 +370,7 @@ export const FEATURES: FeatureItem[] = [
   },
   {
     title: 'TIDAL Library',
-    description: 'Browse liked tracks and playlists after signing in with a registered public client ID. Pick playback sources separately.',
+    description: 'Open Sources → Tidal Hi-Fi to sign in, set a public client ID and browse playlists or liked tracks.',
     category: 'Library & Offline',
     iconName: 'list',
     newInV11: true,
@@ -506,7 +506,7 @@ export const FEATURES: FeatureItem[] = [
   // Lyrics & Design (6)
   {
     title: 'Live Synced Lyrics',
-    description: 'Follow each lyric line in real time with a gentle wave animation as the song progresses.',
+    description: 'Follow each line in the player or open full lyrics. Hide the single-line preview under Appearance whenever you like.',
     category: 'Lyrics & Design',
     iconName: 'music',
   },
@@ -523,14 +523,14 @@ export const FEATURES: FeatureItem[] = [
     iconName: 'sparkles',
   },
   {
-    title: 'Eight Offline Font Styles',
-    description: 'Choose Caveat or Sacramento for handwriting, or try the other six offline styles.',
+    title: 'Seven Offline Font Styles',
+    description: 'Try rounded Bellota, cursive Sacramento or five more fonts. All seven work offline.',
     category: 'Lyrics & Design',
     iconName: 'type',
   },
   {
-    title: 'Performance & Reduce Motion',
-    description: 'Skip heavy lens effects in Performance Mode or enable Reduce Animation for instant snaps.',
+    title: 'Reduce Animation',
+    description: 'Skip page transitions and limit motion in the player by turning on Reduce animation in Appearance.',
     category: 'Lyrics & Design',
     iconName: 'eye',
   },
@@ -544,40 +544,240 @@ export const FEATURES: FeatureItem[] = [
 
 export const FEATURED_SCREENS = {
   home: {
-    "id": "home-caveat",
-    "title": "Home in Caveat",
-    "category": "Design",
-    "caption": "The violet wordmark and Caveat lettering on the dark Home screen.",
-    "image": "/images/home-caveat.png",
-    "alt": "Krystra Music Home in dark mode with the violet wordmark and Caveat lettering."
+    "id": "home-56",
+    "title": "Home and mood mixes",
+    "category": "Library",
+    "caption": "Browse recommendations or return to Violet Hour from the mini player.",
+    "image": "/images/home-56.png",
+    "alt": "Home and mood mixes in Krystra Music on Android 17."
   },
   player: {
-    "id": "player-caveat",
-    "title": "Player in Caveat",
+    "id": "player-56",
+    "title": "Standard player",
     "category": "Player",
-    "caption": "Hi-Res Lossless playback with lyrics above the seek bar.",
-    "image": "/images/player-caveat.png",
-    "alt": "Violet Hour playing in Krystra Music with synchronized lyrics and the Hi-Res Lossless indicator."
+    "caption": "Play Violet Hour with artwork, a synced lyric line and a Hi-Res Lossless indicator.",
+    "image": "/images/player-56.png",
+    "alt": "Standard player in Krystra Music on Android 17."
   },
   lyrics: {
-    "id": "lyrics-caveat",
-    "title": "Caveat lyrics",
+    "id": "lyrics-56",
+    "title": "Synced lyrics",
     "category": "Lyrics",
-    "caption": "Follow synchronized lyrics using Caveat during playback.",
-    "image": "/images/lyrics-caveat.png",
-    "alt": "Synced lyrics for Violet Hour with the current line highlighted in Caveat."
-  }
+    "caption": "Follow the current line while keeping the seek bar and playback controls in reach.",
+    "image": "/images/lyrics-56.png",
+    "alt": "Synced lyrics in Krystra Music on Android 17."
+  },
 } satisfies Record<string, GalleryItem>;
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   ...Object.values(FEATURED_SCREENS),
   {
-    "id": "font-sacramento",
-    "title": "Sacramento",
+    "id": "queue-56",
+    "title": "Up next",
+    "category": "Player",
+    "caption": "See the next tracks from After the Sun and switch shuffle or repeat on.",
+    "image": "/images/queue-56.png",
+    "alt": "Up next in Krystra Music on Android 17."
+  },
+  {
+    "id": "settings-56",
+    "title": "Settings",
+    "category": "System",
+    "caption": "Search settings or open Appearance, Lock Screen and Content Preferences.",
+    "image": "/images/settings-56.png",
+    "alt": "Settings in Krystra Music on Android 17."
+  },
+  {
+    "id": "appearance-56",
+    "title": "Appearance",
     "category": "Design",
-    "caption": "Sacramento selected from eight offline fonts in Appearance.",
-    "image": "/images/font-sacramento.png",
-    "alt": "The Font screen lists all eight offline styles with a checkmark next to Sacramento."
+    "caption": "Set the theme, font, icons, colors and predictive back gestures.",
+    "image": "/images/appearance-56.png",
+    "alt": "Appearance in Krystra Music on Android 17."
+  },
+  {
+    "id": "bellota-56",
+    "title": "Bellota",
+    "category": "Design",
+    "caption": "Pick Bellota or preview the six other offline fonts, including Sacramento.",
+    "image": "/images/bellota-56.png",
+    "alt": "Bellota in Krystra Music on Android 17."
+  },
+  {
+    "id": "light-56",
+    "title": "Light theme",
+    "category": "Design",
+    "caption": "See the Appearance controls on a light background with Bellota selected.",
+    "image": "/images/light-56.png",
+    "alt": "Light theme in Krystra Music on Android 17."
+  },
+  {
+    "id": "widgets-56",
+    "title": "Widget gallery",
+    "category": "Widgets",
+    "caption": "Preview Curve and Lyrics and add them to your Android home screen.",
+    "image": "/images/widgets-56.png",
+    "alt": "Widget gallery in Krystra Music on Android 17."
+  },
+  {
+    "id": "live-widgets-56",
+    "title": "Curve and Lyrics on Android",
+    "category": "Widgets",
+    "caption": "Pause the song from Curve or follow the current line in Lyrics.",
+    "image": "/images/live-widgets-56.png",
+    "alt": "Curve and Lyrics on Android in Krystra Music on Android 17."
+  },
+  {
+    "id": "pause-widgets-56",
+    "title": "Paused widgets",
+    "category": "Widgets",
+    "caption": "Resume Violet Hour with the play button on either widget.",
+    "image": "/images/pause-widgets-56.png",
+    "alt": "Paused widgets in Krystra Music on Android 17."
+  },
+  {
+    "id": "miscellaneous-56",
+    "title": "Miscellaneous",
+    "category": "System",
+    "caption": "Open Widgets to choose Curve, Lyrics, Orbit or Matrix.",
+    "image": "/images/miscellaneous-56.png",
+    "alt": "Miscellaneous in Krystra Music on Android 17."
+  },
+  {
+    "id": "icons-56",
+    "title": "Icon style",
+    "category": "Design",
+    "caption": "Compare five packs, change stroke weight and switch between outline, duotone and filled icons.",
+    "image": "/images/icons-56.png",
+    "alt": "Icon style in Krystra Music on Android 17."
+  },
+  {
+    "id": "lights-56",
+    "title": "Your lights",
+    "category": "Design",
+    "caption": "Preview a palette, use colors from the album cover or create a custom mix.",
+    "image": "/images/lights-56.png",
+    "alt": "Your lights in Krystra Music on Android 17."
+  },
+  {
+    "id": "glass-level-56",
+    "title": "Liquid Glass intensity",
+    "category": "Design",
+    "caption": "Adjust the strength of Liquid Glass and reduce animation or dynamic blur.",
+    "image": "/images/glass-level-56.png",
+    "alt": "Liquid Glass intensity in Krystra Music on Android 17."
+  },
+  {
+    "id": "lyrics-controls-56",
+    "title": "Lyrics settings",
+    "category": "Lyrics",
+    "caption": "Change preview visibility, blur unfocused lines or choose a translation language.",
+    "image": "/images/lyrics-controls-56.png",
+    "alt": "Lyrics settings in Krystra Music on Android 17."
+  },
+  {
+    "id": "preview-toggle-56",
+    "title": "Lyrics in Settings search",
+    "category": "Lyrics",
+    "caption": "Search for lyrics to find the preview, blur, sources and translation controls.",
+    "image": "/images/preview-toggle-56.png",
+    "alt": "Lyrics in Settings search in Krystra Music on Android 17."
+  },
+  {
+    "id": "hidden-56",
+    "title": "Hidden lyric preview",
+    "category": "Player",
+    "caption": "Keep the artwork and playback controls visible without the one-line preview.",
+    "image": "/images/hidden-56.png",
+    "alt": "Hidden lyric preview in Krystra Music on Android 17."
+  },
+  {
+    "id": "lyric-sources-56",
+    "title": "Lyrics sources",
+    "category": "Lyrics",
+    "caption": "Reorder providers or prioritize lyrics with syllable timing.",
+    "image": "/images/lyric-sources-56.png",
+    "alt": "Lyrics sources in Krystra Music on Android 17."
+  },
+  {
+    "id": "language-56",
+    "title": "Translation language",
+    "category": "Lyrics",
+    "caption": "Follow the app language or search for a different translation language.",
+    "image": "/images/language-56.png",
+    "alt": "Translation language in Krystra Music on Android 17."
+  },
+  {
+    "id": "home-bellota",
+    "title": "Home in Bellota",
+    "category": "Design",
+    "caption": "The violet wordmark above listening recommendations.",
+    "image": "/images/home-bellota.png",
+    "alt": "Home in Bellota in Krystra Music on Android 17."
+  },
+  {
+    "id": "player-bellota",
+    "title": "Player in Bellota",
+    "category": "Player",
+    "caption": "Now Playing with a synced line, track progress and playback controls.",
+    "image": "/images/player-bellota.png",
+    "alt": "Player in Bellota in Krystra Music on Android 17."
+  },
+  {
+    "id": "live-orbit-matrix",
+    "title": "Orbit and Matrix on Android",
+    "category": "Widgets",
+    "caption": "Orbit shows the cover and controls. The Matrix cover fills in as the track plays.",
+    "image": "/images/live-orbit-matrix.png",
+    "alt": "Orbit and Matrix on Android in Krystra Music on Android 17."
+  },
+  {
+    "id": "orbit-matrix",
+    "title": "Orbit and Matrix previews",
+    "category": "Widgets",
+    "caption": "Choose a circular cover or a dot-matrix display.",
+    "image": "/images/orbit-matrix.png",
+    "alt": "Orbit and Matrix previews in Krystra Music on Android 17."
+  },
+  {
+    "id": "settings-more-55",
+    "title": "More settings",
+    "category": "System",
+    "caption": "Your Privacy, Update, Language and Miscellaneous.",
+    "image": "/images/settings-more-55.png",
+    "alt": "More settings in Krystra Music on Android 17."
+  },
+  {
+    "id": "accounts-55",
+    "title": "Account and integrations",
+    "category": "Library",
+    "caption": "Google, Spotify, Discord and scrobbling connections.",
+    "image": "/images/accounts-55.png",
+    "alt": "Account and integrations in Krystra Music on Android 17."
+  },
+  {
+    "id": "sources-55",
+    "title": "Sources",
+    "category": "Playback",
+    "caption": "Manage audio sources, including Tidal Hi-Fi and Krystra Music Hi-Res Lossless.",
+    "image": "/images/sources-55.png",
+    "alt": "Sources in Krystra Music on Android 17."
+  },
+  {
+    "id": "tidal-55",
+    "title": "Tidal Hi-Fi",
+    "category": "Playback",
+    "caption": "Open optional TIDAL sign-in and manage the primary server and failover in Sources.",
+    "image": "/images/tidal-55.png",
+    "alt": "Tidal Hi-Fi in Krystra Music on Android 17."
+  },
+  {
+    "id": "orbit-paused-55",
+    "title": "Orbit and Matrix paused",
+    "category": "Widgets",
+    "caption": "Both widgets show a play button while playback is paused.",
+    "image": "/images/orbit-paused-55.png",
+    "alt": "Orbit and Matrix paused in Krystra Music on Android 17."
   },
   {
     "id": "app-info",
@@ -604,14 +804,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "alt": "Home in Sacramento in Krystra Music on Android 17."
   },
   {
-    "id": "font-caveat",
-    "title": "Caveat",
-    "category": "Design",
-    "caption": "Select Caveat in Settings → Appearance → Font for a handwritten look with variable weights.",
-    "image": "/images/font-caveat.png",
-    "alt": "Caveat in Krystra Music on Android 17."
-  },
-  {
     "id": "player-sacramento",
     "title": "Player in Sacramento",
     "category": "Player",
@@ -620,68 +812,12 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "alt": "Player in Sacramento in Krystra Music on Android 17."
   },
   {
-    "id": "caveat-ui",
-    "title": "Appearance in Caveat",
-    "category": "Design",
-    "caption": "The dark Appearance page with Caveat applied to controls and labels.",
-    "image": "/images/caveat-ui.png",
-    "alt": "Appearance in Caveat in Krystra Music on Android 17."
-  },
-  {
-    "id": "sacramento-light",
-    "title": "Appearance in Sacramento",
-    "category": "Design",
-    "caption": "The light Appearance page with Sacramento selected.",
-    "image": "/images/sacramento-light.png",
-    "alt": "Appearance in Sacramento in Krystra Music on Android 17."
-  },
-  {
-    "id": "changelog",
-    "title": "In-app changelog",
-    "category": "System",
-    "caption": "Open Settings → Update → Changelog to read the notes for build 53 offline.",
-    "image": "/images/changelog.png",
-    "alt": "In-app changelog in Krystra Music on Android 17."
-  },
-  {
-    "id": "v11-first-settings",
-    "title": "Settings home",
-    "category": "System",
-    "caption": "Find Appearance, Playback and the other settings on illustrated tiles.",
-    "image": "/images/v11-first-settings.png",
-    "alt": "Settings home in Krystra Music. Find Appearance, Playback and the other settings on illustrated tiles."
-  },
-  {
-    "id": "v11-first-icons",
-    "title": "Icon style",
-    "category": "Design",
-    "caption": "Compare five icon packs and customize fill, weight, corners and likes.",
-    "image": "/images/v11-first-icons.png",
-    "alt": "Icon style in Krystra Music. Compare five icon packs and customize fill, weight, corners and likes."
-  },
-  {
-    "id": "v11-first-lights",
-    "title": "Your lights",
-    "category": "Design",
-    "caption": "Preview Spectrum in Bands mode against light and dark surfaces.",
-    "image": "/images/v11-first-lights.png",
-    "alt": "Your lights in Krystra Music. Preview Spectrum in Bands mode against light and dark surfaces."
-  },
-  {
     "id": "v11-first-mini",
     "title": "Mini player",
     "category": "Player",
     "caption": "Play or pause without leaving Settings. Spectrum colors carry through to the switches and tabs.",
     "image": "/images/v11-first-mini.png",
     "alt": "Mini player in Krystra Music. Play or pause without leaving Settings. Spectrum colors carry through to the switches and tabs."
-  },
-  {
-    "id": "v11-first-day",
-    "title": "Light theme",
-    "category": "Design",
-    "caption": "See how the illustrated Settings tiles look in light mode.",
-    "image": "/images/v11-first-day.png",
-    "alt": "Light theme in Krystra Music. See how the illustrated Settings tiles look in light mode."
   },
   {
     "id": "v11-first-search",
@@ -740,14 +876,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "alt": "Lock screen settings in Krystra Music on Android 17. Choose a large or compact clock and decide when artwork plays."
   },
   {
-    "id": "v11-sources",
-    "title": "Lossless sources",
-    "category": "Playback",
-    "caption": "Set the order for Tidal Hi-Fi and Krystra Music Hi-Res Lossless.",
-    "image": "/images/v11-sources.png",
-    "alt": "Krystra Music on Android 17. Set the order for Tidal Hi-Fi and Krystra Music Hi-Res Lossless."
-  },
-  {
     "id": "v11-jamesdsp",
     "title": "JamesDSP",
     "category": "Sound",
@@ -772,28 +900,12 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "alt": "Krystra Music on Android 17. Pause listening or search history independently and block screenshots."
   },
   {
-    "id": "v11-glass-intensity",
-    "title": "Glass intensity",
-    "category": "Design",
-    "caption": "Adjust the strength of Liquid Glass from 0% to 150%.",
-    "image": "/images/v11-glass-intensity.png",
-    "alt": "Krystra Music on Android 17. Adjust the strength of Liquid Glass from 0% to 150%."
-  },
-  {
     "id": "v11-dynamic-bass",
     "title": "Dynamic bass boost",
     "category": "Sound",
     "caption": "Set the maximum gain for dynamic bass boost.",
     "image": "/images/v11-dynamic-bass.png",
     "alt": "Krystra Music on Android 17. Set the maximum gain for dynamic bass boost."
-  },
-  {
-    "id": "v11-tidal",
-    "title": "TIDAL account",
-    "category": "Library",
-    "caption": "Connect a TIDAL library through a browser with a registered public client ID.",
-    "image": "/images/v11-tidal.png",
-    "alt": "Krystra Music on Android 17. Connect a TIDAL library through a browser with a registered public client ID."
   },
   {
     "id": "v11-heart",
@@ -876,22 +988,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "alt": "Krystra Music local music library tabs"
   },
   {
-    "id": "appearance",
-    "title": "Liquid Glass & Motion",
-    "category": "Design",
-    "caption": "Fine-tune System/Light/Dark themes, Liquid Glass refraction, progressive blur, and Reduce Animation.",
-    "image": "/images/appearance.png",
-    "alt": "Krystra Music Appearance settings showing Liquid Glass toggle"
-  },
-  {
-    "id": "fonts",
-    "title": "Offline Font Switcher",
-    "category": "Design",
-    "caption": "Preview all eight offline fonts, including Caveat and Sacramento.",
-    "image": "/images/fonts.png?v=53",
-    "alt": "Krystra Music offline Font selector"
-  },
-  {
     "id": "player-comfortaa",
     "title": "Comfortaa Theme",
     "category": "Design",
@@ -914,14 +1010,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "caption": "Connect a read-only GitHub token to check private releases with full SHA-256 and signature verification.",
     "image": "/images/update.png?v=53",
     "alt": "Krystra Music in-app Update settings screen"
-  },
-  {
-    "id": "sections",
-    "title": "Clean Settings Hub",
-    "category": "System",
-    "caption": "Every control organized logically from Downloads and Playback to Storage, Backup, and Language.",
-    "image": "/images/sections.png",
-    "alt": "Krystra Music Settings overview screen"
   },
   {
     "id": "output",
@@ -1026,14 +1114,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "caption": "Optional YouTube sign-in screen captured on Android 17 in Krystra Music V1.1-First release.",
     "image": "/images/connect-start.png?v=53",
     "alt": "Optional YouTube sign-in in Krystra Music on Android 17."
-  },
-  {
-    "id": "main",
-    "title": "Home and mood mixes",
-    "category": "Library",
-    "caption": "Home and mood mixes screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/main.png?v=53",
-    "alt": "Home and mood mixes in Krystra Music on Android 17."
   },
   {
     "id": "library",
@@ -1276,22 +1356,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "alt": "More presets in Krystra Music on Android 17."
   },
   {
-    "id": "settings",
-    "title": "Settings",
-    "category": "System",
-    "caption": "Settings screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/settings.png",
-    "alt": "Settings in Krystra Music on Android 17."
-  },
-  {
-    "id": "find-settings",
-    "title": "Search settings",
-    "category": "System",
-    "caption": "Search settings screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/find-settings.png",
-    "alt": "Search settings in Krystra Music on Android 17."
-  },
-  {
     "id": "wifi",
     "title": "Wi-Fi streaming quality",
     "category": "System",
@@ -1306,14 +1370,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "caption": "Mobile streaming quality screen captured on Android 17 in Krystra Music V1.1-First release.",
     "image": "/images/mobile.png",
     "alt": "Mobile streaming quality in Krystra Music on Android 17."
-  },
-  {
-    "id": "account",
-    "title": "Account and integrations",
-    "category": "Library",
-    "caption": "Account and integrations screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/account.png",
-    "alt": "Account and integrations in Krystra Music on Android 17."
   },
   {
     "id": "spotify",
@@ -1362,22 +1418,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "caption": "Resonance setup screen captured on Android 17 in Krystra Music V1.1-First release.",
     "image": "/images/resonance.png",
     "alt": "Resonance setup in Krystra Music on Android 17."
-  },
-  {
-    "id": "sources",
-    "title": "Source order and fallback",
-    "category": "Library",
-    "caption": "Source order and fallback screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/sources.png",
-    "alt": "Source order and fallback in Krystra Music on Android 17."
-  },
-  {
-    "id": "sources2",
-    "title": "Track length matching",
-    "category": "Library",
-    "caption": "Track length matching screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/sources2.png",
-    "alt": "Track length matching in Krystra Music on Android 17."
   },
   {
     "id": "addon",
@@ -1492,92 +1532,12 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "alt": "Collapsed glass mini player in Krystra Music on Android 17."
   },
   {
-    "id": "light",
-    "title": "Light mode",
-    "category": "Design",
-    "caption": "Light mode screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/light.png",
-    "alt": "Light mode in Krystra Music on Android 17."
-  },
-  {
-    "id": "appearance2",
-    "title": "Player theme and artwork",
-    "category": "Design",
-    "caption": "Player theme and artwork screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/appearance2.png",
-    "alt": "Player theme and artwork in Krystra Music on Android 17."
-  },
-  {
-    "id": "appearance3",
-    "title": "Animated covers and lyrics",
-    "category": "Design",
-    "caption": "Animated covers and lyrics screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/appearance3.png",
-    "alt": "Animated covers and lyrics in Krystra Music on Android 17."
-  },
-  {
-    "id": "lyrics-sources",
-    "title": "Lyrics providers",
-    "category": "Design",
-    "caption": "Lyrics providers screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/lyrics-sources.png",
-    "alt": "Lyrics providers in Krystra Music on Android 17."
-  },
-  {
-    "id": "translation",
-    "title": "Translation language",
-    "category": "Design",
-    "caption": "Translation language screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/translation.png",
-    "alt": "Translation language in Krystra Music on Android 17."
-  },
-  {
     "id": "canvas",
     "title": "Spotify Canvas setup",
     "category": "Design",
     "caption": "Spotify Canvas setup screen captured on Android 17 in Krystra Music V1.1-First release.",
     "image": "/images/canvas.png",
     "alt": "Spotify Canvas setup in Krystra Music on Android 17."
-  },
-  {
-    "id": "font-legacy",
-    "title": "Legacy",
-    "category": "Design",
-    "caption": "Legacy screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/font-legacy.png?v=53",
-    "alt": "Legacy in Krystra Music on Android 17."
-  },
-  {
-    "id": "font-lucida",
-    "title": "Lucida Handwriting",
-    "category": "Design",
-    "caption": "Lucida Handwriting screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/font-lucida.png?v=53",
-    "alt": "Lucida Handwriting in Krystra Music on Android 17."
-  },
-  {
-    "id": "font-segoe",
-    "title": "Segoe Script",
-    "category": "Design",
-    "caption": "Segoe Script screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/font-segoe.png?v=53",
-    "alt": "Segoe Script in Krystra Music on Android 17."
-  },
-  {
-    "id": "font-nunito",
-    "title": "Nunito",
-    "category": "Design",
-    "caption": "Nunito screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/font-nunito.png?v=53",
-    "alt": "Nunito in Krystra Music on Android 17."
-  },
-  {
-    "id": "font-comfortaa",
-    "title": "Comfortaa",
-    "category": "Design",
-    "caption": "Comfortaa screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/font-comfortaa.png?v=53",
-    "alt": "Comfortaa in Krystra Music on Android 17."
   },
   {
     "id": "lucida-list",
@@ -1596,14 +1556,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "alt": "Segoe Script selected in Krystra Music on Android 17."
   },
   {
-    "id": "performance",
-    "title": "High performance mode",
-    "category": "System",
-    "caption": "High performance mode screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/performance.png",
-    "alt": "High performance mode in Krystra Music on Android 17."
-  },
-  {
     "id": "storage",
     "title": "Storage and cache",
     "category": "System",
@@ -1618,22 +1570,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "caption": "Backup and Restore screen captured on Android 17 in Krystra Music V1.1-First release.",
     "image": "/images/backup.png",
     "alt": "Backup and Restore in Krystra Music on Android 17."
-  },
-  {
-    "id": "misc",
-    "title": "Player preferences",
-    "category": "System",
-    "caption": "Player preferences screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/misc.png",
-    "alt": "Player preferences in Krystra Music on Android 17."
-  },
-  {
-    "id": "misc2",
-    "title": "Queue history and audio alignment",
-    "category": "System",
-    "caption": "Queue history and audio alignment screen captured on Android 17 in Krystra Music V1.1-First release.",
-    "image": "/images/misc2.png",
-    "alt": "Queue history and audio alignment in Krystra Music on Android 17."
   },
   {
     "id": "language",
@@ -1660,6 +1596,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     "alt": "More languages in Krystra Music on Android 17."
   }
 ];
+
 export const FAQ_ITEMS = [
   {
     q: 'Do I need to sign in to use Krystra Music?',
@@ -1667,7 +1604,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'Can I update from the v1.1 beta without uninstalling?',
-    a: 'Install one signed APK over your existing v1.1 build to keep your library and settings. Version code 53 uses the same signing key as builds 51 and 52.',
+    a: 'Install one signed APK over your existing v1.1 build to keep your library and settings. Build 56 uses the same signing key as earlier v1.1 builds.',
   },
   {
     q: 'Can I install v1.1 over v1.0?',
@@ -1675,7 +1612,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'What changed in v1.1?',
-    a: 'Settings now uses illustrated tiles. In Appearance, try five icon packs and create your own palette with Your lights. The mini player and full player keep the colored seek bar without a ring around play and pause. The release also includes lock screen playback, smart buffering, JamesDSP and optional lossless sources.',
+    a: 'Build 56 brings back the standard player with a synced lyric preview. Add Curve, Lyrics, Orbit or Matrix from Miscellaneous → Widgets. Try Bellota and Sacramento offline. In Appearance, try five icon packs and create your own palette with Your lights. The mini player and full player keep the colored seek bar without a ring around play and pause. The release also includes lock screen playback, smart buffering, JamesDSP and optional lossless sources.',
   },
   {
     q: 'Which APK file should I download?',
@@ -1703,28 +1640,44 @@ export const CHANGELOG_RELEASES: ChangelogRelease[] = [
   {
     "version": "V1.1-First release",
     "tag": "v1.1",
-    "date": "December 29, 2026",
+    "date": "December 30, 2026",
     "isLatest": true,
-    "headline": "Violet artwork, Caveat and Sacramento, illustrated Settings and Your lights",
+    "headline": "Standard player, synced lyrics and four home screen widgets",
     "groups": [
       {
-        "heading": "Violet artwork and handwritten fonts",
+        "heading": "Standard player and synced lyrics · build 56",
+        "items": [
+          "Removed the Player design and Lyrics style options. Music opens in the standard player with the usual seek bar, artwork and playback controls.",
+          "The current lyric line still follows the song. Hide lyrics preview turns off that line without closing access to full lyrics.",
+          "Upgrades keep the preview choice from the last active layout. The Curve, Lyrics, Orbit and Matrix widgets remain available in Miscellaneous."
+        ]
+      },
+      {
+        "heading": "Motion, lyrics and home screen · build 55",
+        "items": [
+          "Build 55 introduced optional lyric effects. Build 56 restores the standard synced lyrics view.",
+          "Pages expand from the tap location. Tabs, panels, player gestures and touch feedback use Square-inspired transitions. Reduce animation keeps navigation immediate.",
+          "Open Settings → Miscellaneous → Widgets to add Curve, Lyrics, Orbit or Matrix. The Dot-Play gallery excludes Dot and Pill.",
+          "Widget buttons now follow the active player when you pause or resume. Lyrics preview descriptions are translated across the supported languages.",
+          "Use Sources → Tidal Hi-Fi for TIDAL sign-in, custom client ID and library access. The separate Accounts entry and High performance mode are gone.",
+          "Bellota and Sacramento are available offline. Old Caveat and Legacy preferences fall back to Default."
+        ]
+      },
+      {
+        "heading": "Player designs, widgets and Bellota · build 54",
+        "items": [
+          "Build 54 introduced alternate player layouts. Build 56 returns all users to the standard player.",
+          "Build 54 introduced the widget gallery. Lyrics follows timed lines when available and shows track details otherwise.",
+          "Choose Bellota under Appearance → Font. Caveat and Legacy font selections return to Default. Sacramento remains available.",
+          "Sign in directly from Sources → Tidal Hi-Fi with the bundled public client ID. Build 55 moves the custom ID into this source. TIDAL library access and independent playback servers remain separate."
+        ]
+      },
+      {
+        "heading": "Violet artwork and handwritten fonts · build 53",
         "items": [
           "The launcher uses the violet Krystra Music icon. The transparent wordmark appears on Home, the welcome screen, mixes, Replay and lyric cards.",
-          "Open Settings → Appearance → Font to preview Caveat or Sacramento. Both are bundled for offline use and can be found through Settings search.",
-          "This update uses version code 53 and the same signing key as earlier v1.1 builds. Install it over your current v1.1 app to keep your library and preferences."
-        ]
-      },
-      {
-        "heading": "Updating v1.1",
-        "items": [
-          "Install one signed APK over your existing v1.1 build to keep your library and settings. Version code 53 uses the same signing key as builds 51 and 52."
-        ]
-      },
-      {
-        "heading": "Moving from v1.0",
-        "items": [
-          "The v1.0 signing key and package differ. Export your data in Settings → Backup and Restore and check the backup outside the app. Save downloaded music separately. Install the new APK, import the backup and reconnect your accounts."
+          "Build 53 introduced Caveat and Sacramento for offline use. Build 54 replaces Caveat with Bellota.",
+          "Build 53 uses the same signing key as earlier v1.1 builds. Install it over your current v1.1 app to keep your library and preferences."
         ]
       },
       {
@@ -1785,7 +1738,7 @@ export const CHANGELOG_RELEASES: ChangelogRelease[] = [
         "items": [
           "In Settings → Sources, enable Tidal Hi-Fi and Krystra Music Hi-Res Lossless separately. Select Lossless for Wi-Fi or mobile data to use them. Both are optional community sources. Availability and audio quality depend on the server and track.",
           "Choose a Tidal Hi-Fi server and decide whether to try backups. Krystra checks the primary first and retries failed health checks. Both sources reject incomplete FLAC headers and direct files that cannot be read.",
-          "In Account & integrations, enter a registered public TIDAL client ID to connect through the browser. Browse playlists and liked tracks. Account access and playback sources are configured separately."
+          "In Sources → Tidal Hi-Fi, use the built-in public client ID or enter your own to connect through the browser. Browse playlists and liked tracks. Account access and playback sources are configured separately."
         ]
       },
       {
