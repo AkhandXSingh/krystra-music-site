@@ -86,7 +86,7 @@ export const KRYSTRA_META = {
   name: 'Krystra Music',
   version: 'V1.1-First release',
   tag: 'v1.1',
-  releaseDate: 'December 30, 2026',
+  releaseDate: 'January 1, 2027',
   minAndroid: 'Android 8.0+',
   license: 'GPL-3.0',
   developer: 'Akhand Pratap Singh',
@@ -111,17 +111,17 @@ export const APK_BUILDS: ApkBuild[] = [
     fileName: 'Krystra-Music-V1.1-First-release-universal.apk',
     bestFor: 'Works on every supported Android 8.0+ phone, tablet, or emulator. Pick this if unsure.',
     recommended: true,
-    sha256: '1ae8d9bab19a31acd45c55c40e230bf91a56fff3337e58381d6e686db69a9d53',
+    sha256: '944dd5c2258d04743fc4283581eb628fc7e3be95ead131f0282f5ffe7104c3c9',
     downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release-universal.apk',
   },
   {
     id: 'arm64',
     label: 'arm64-v8a',
     arch: '64-bit ARM',
-    size: '38.3 MB',
+    size: '38.4 MB',
     fileName: 'Krystra-Music-V1.1-First-release_arm64-v8a.apk',
     bestFor: 'Best size-to-speed pick for modern Android phones and tablets made in the last 7 years.',
-    sha256: 'c716fc1397983bb2e9a7623cbb8505eb5c1fea04406afa2ad93298d37e108ee4',
+    sha256: 'b14d8e83831a28dbff127a3b38359d944ce28f436a979a6086b599598cc65f37',
     downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release_arm64-v8a.apk',
   },
   {
@@ -131,7 +131,7 @@ export const APK_BUILDS: ApkBuild[] = [
     size: '32.2 MB',
     fileName: 'Krystra-Music-V1.1-First-release_armeabi-v7a.apk',
     bestFor: 'Smallest download tailored for older 32-bit ARM Android phones and lightweight hardware.',
-    sha256: '2e9ef5d84102407abf19b18ffff3b226b2ab1c2b4f523ec48649099d9b1f7e38',
+    sha256: 'b9b99422fa997152b39ecf1e0b200ce7c1f38d29717a55dd323911ce094a82bd',
     downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release_armeabi-v7a.apk',
   },
   {
@@ -141,7 +141,7 @@ export const APK_BUILDS: ApkBuild[] = [
     size: '40.7 MB',
     fileName: 'Krystra-Music-V1.1-First-release_x86_64.apk',
     bestFor: 'Built for Android emulators, Chromebooks, and Intel/AMD-based Android tablets.',
-    sha256: 'd85db959c409b537d49e7cfd409e791181a5bb702515010457907b8dc7ad39bb',
+    sha256: 'a0891399431e791dd76c71d0a803aebaa0109b4f1db677d2867129d6c75a379c',
     downloadUrl: releaseAssets + 'Krystra-Music-V1.1-First-release_x86_64.apk',
   },
 ];
@@ -256,6 +256,7 @@ export const EQ_PRESETS: Record<string, number[]> = {
 };
 
 export const MARQUEE_ITEMS = [
+  'Cyberpunk Interface',
   '8D Spatial Audio',
   '7-Band Equalizer',
   'Liquid Glass UI',
@@ -277,6 +278,13 @@ export const MARQUEE_ITEMS = [
 ];
 
 export const FEATURES: FeatureItem[] = [
+  {
+    title: 'Cyberpunk interface',
+    description: 'Choose Cyberpunk in Settings → Appearance for neon controls, angled panels and a grid behind the player. Switch back to Default without losing your colors or font.',
+    category: 'Lyrics & Design',
+    iconName: 'sparkles',
+    newInV11: true,
+  },
   {
     title: 'Home Screen Widgets',
     description: 'Add Curve, Lyrics, Orbit or Matrix from Settings → Miscellaneous → Widgets. Control playback from the Android home screen.',
@@ -544,6 +552,218 @@ export const FEATURES: FeatureItem[] = [
 
 export const FEATURED_SCREENS = {
   home: {
+    "id": "home-57",
+    "title": "Cyberpunk Home",
+    "category": "Library",
+    "caption": "Browse mood mixes with neon shortcuts and the mini player in reach.",
+    "image": "/images/home-57.png",
+    "alt": "Cyberpunk Home in Krystra Music on Android 17."
+  },
+  player: {
+    "id": "player-57",
+    "title": "Cyberpunk player",
+    "category": "Player",
+    "caption": "Follow the current line and use the tick marks on the seek bar to find your place.",
+    "image": "/images/player-57.png",
+    "alt": "Cyberpunk player in Krystra Music on Android 17."
+  },
+  lyrics: {
+    "id": "lyrics-57",
+    "title": "Cyberpunk lyrics",
+    "category": "Lyrics",
+    "caption": "Read the current line in cyan while the artwork fades into the background.",
+    "image": "/images/lyrics-57.png",
+    "alt": "Cyberpunk lyrics in Krystra Music on Android 17."
+  },
+} satisfies Record<string, GalleryItem>;
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  ...Object.values(FEATURED_SCREENS),
+  {
+    "id": "appearance-57",
+    "title": "Interface theme",
+    "category": "Design",
+    "caption": "Open Settings → Appearance and switch between Default and Cyberpunk.",
+    "image": "/images/appearance-57.png",
+    "alt": "Interface theme in Krystra Music on Android 17."
+  },
+  {
+    "id": "default-appearance-57",
+    "title": "Default interface",
+    "category": "Design",
+    "caption": "Keep the original rounded controls and the same appearance preferences.",
+    "image": "/images/default-appearance-57.png",
+    "alt": "Default interface in Krystra Music on Android 17."
+  },
+  {
+    "id": "default-home-57",
+    "title": "Default Home",
+    "category": "Library",
+    "caption": "Compare the original Home screen and mini player with Cyberpunk.",
+    "image": "/images/default-home-57.png",
+    "alt": "Default Home in Krystra Music on Android 17."
+  },
+  {
+    "id": "settings-57",
+    "title": "Cyberpunk settings",
+    "category": "System",
+    "caption": "Open Appearance or search for a setting on the dashboard.",
+    "image": "/images/settings-57.png",
+    "alt": "Cyberpunk settings in Krystra Music on Android 17."
+  },
+  {
+    "id": "search-theme-57",
+    "title": "Find the theme switch",
+    "category": "Design",
+    "caption": "Search for Cyberpunk from Settings and switch themes in the results.",
+    "image": "/images/search-theme-57.png",
+    "alt": "Find the theme switch in Krystra Music on Android 17."
+  },
+  {
+    "id": "mode-light-57",
+    "title": "Light mode",
+    "category": "Design",
+    "caption": "Use Cyberpunk with a light background and darker controls.",
+    "image": "/images/mode-light-57.png",
+    "alt": "Light mode in Krystra Music on Android 17."
+  },
+  {
+    "id": "mode-dark-57",
+    "title": "Dark mode",
+    "category": "Design",
+    "caption": "Keep the neon accents on a dark background.",
+    "image": "/images/mode-dark-57.png",
+    "alt": "Dark mode in Krystra Music on Android 17."
+  },
+  {
+    "id": "mode-system-57",
+    "title": "System mode",
+    "category": "Design",
+    "caption": "Let Android choose when the Cyberpunk interface switches to dark mode.",
+    "image": "/images/mode-system-57.png",
+    "alt": "System mode in Krystra Music on Android 17."
+  },
+  {
+    "id": "accent-57",
+    "title": "Sunset in Cyberpunk",
+    "category": "Design",
+    "caption": "Keep a custom Your lights palette when changing interface themes.",
+    "image": "/images/accent-57.png",
+    "alt": "Sunset in Cyberpunk in Krystra Music on Android 17."
+  },
+  {
+    "id": "lights-57",
+    "title": "Your lights palettes",
+    "category": "Design",
+    "caption": "Choose a saved palette, pick your own colors or match the cover.",
+    "image": "/images/lights-57.png",
+    "alt": "Your lights palettes in Krystra Music on Android 17."
+  },
+  {
+    "id": "icons-57",
+    "title": "Icon style options",
+    "category": "Design",
+    "caption": "Choose the fill, pack, weight and corners of your icons.",
+    "image": "/images/icons-57.png",
+    "alt": "Icon style options in Krystra Music on Android 17."
+  },
+  {
+    "id": "font-selected-57",
+    "title": "Bellota in Cyberpunk",
+    "category": "Design",
+    "caption": "Pick a font independently of the interface theme.",
+    "image": "/images/font-selected-57.png",
+    "alt": "Bellota in Cyberpunk in Krystra Music on Android 17."
+  },
+  {
+    "id": "paused-57",
+    "title": "Paused in Cyberpunk",
+    "category": "Player",
+    "caption": "Resume Violet Hour from the cyan play button.",
+    "image": "/images/paused-57.png",
+    "alt": "Paused in Cyberpunk in Krystra Music on Android 17."
+  },
+  {
+    "id": "queue-57",
+    "title": "Cyberpunk queue",
+    "category": "Player",
+    "caption": "Check the next tracks while keeping playback controls on screen.",
+    "image": "/images/queue-57.png",
+    "alt": "Cyberpunk queue in Krystra Music on Android 17."
+  },
+  {
+    "id": "library-57",
+    "title": "Cyberpunk library",
+    "category": "Library",
+    "caption": "Open downloads, local tracks and playlists from the library.",
+    "image": "/images/library-57.png",
+    "alt": "Cyberpunk library in Krystra Music on Android 17."
+  },
+  {
+    "id": "local-57",
+    "title": "Local music in Cyberpunk",
+    "category": "Library",
+    "caption": "Browse audio on your device by song, artist, album or playlist.",
+    "image": "/images/local-57.png",
+    "alt": "Local music in Cyberpunk in Krystra Music on Android 17."
+  },
+  {
+    "id": "explore-57",
+    "title": "Explore moods",
+    "category": "Library",
+    "caption": "Find playlists by mood, from Chill to Party.",
+    "image": "/images/explore-57.png",
+    "alt": "Explore moods in Krystra Music on Android 17."
+  },
+  {
+    "id": "search-57",
+    "title": "Cyberpunk search",
+    "category": "Library",
+    "caption": "Search YouTube, your library or add-ons from one screen.",
+    "image": "/images/search-57.png",
+    "alt": "Cyberpunk search in Krystra Music on Android 17."
+  },
+  {
+    "id": "widgets-57",
+    "title": "Widgets in Settings",
+    "category": "Widgets",
+    "caption": "Preview Curve and Lyrics in the Cyberpunk interface.",
+    "image": "/images/widgets-57.png",
+    "alt": "Widgets in Settings in Krystra Music on Android 17."
+  },
+  {
+    "id": "lock-57",
+    "title": "Lock screen settings",
+    "category": "System",
+    "caption": "Choose a clock size and artwork options for the lock screen player.",
+    "image": "/images/lock-57.png",
+    "alt": "Lock screen settings in Krystra Music on Android 17."
+  },
+  {
+    "id": "playback-57",
+    "title": "Playback options",
+    "category": "Playback",
+    "caption": "Open sound effects, choose output precision or set USB DAC preferences.",
+    "image": "/images/playback-57.png",
+    "alt": "Playback options in Krystra Music on Android 17."
+  },
+  {
+    "id": "dsp-57",
+    "title": "JamesDSP in Cyberpunk",
+    "category": "Sound",
+    "caption": "Find output gain, dynamics, bass and equalizer controls.",
+    "image": "/images/dsp-57.png",
+    "alt": "JamesDSP in Cyberpunk in Krystra Music on Android 17."
+  },
+  {
+    "id": "privacy-57",
+    "title": "Your Privacy",
+    "category": "System",
+    "caption": "Choose whether to save listening and search history or block screenshots.",
+    "image": "/images/privacy-57.png",
+    "alt": "Your Privacy in Krystra Music on Android 17."
+  },
+  {
     "id": "home-56",
     "title": "Home and mood mixes",
     "category": "Library",
@@ -551,7 +771,7 @@ export const FEATURED_SCREENS = {
     "image": "/images/home-56.png",
     "alt": "Home and mood mixes in Krystra Music on Android 17."
   },
-  player: {
+  {
     "id": "player-56",
     "title": "Standard player",
     "category": "Player",
@@ -559,7 +779,7 @@ export const FEATURED_SCREENS = {
     "image": "/images/player-56.png",
     "alt": "Standard player in Krystra Music on Android 17."
   },
-  lyrics: {
+  {
     "id": "lyrics-56",
     "title": "Synced lyrics",
     "category": "Lyrics",
@@ -567,10 +787,6 @@ export const FEATURED_SCREENS = {
     "image": "/images/lyrics-56.png",
     "alt": "Synced lyrics in Krystra Music on Android 17."
   },
-} satisfies Record<string, GalleryItem>;
-
-export const GALLERY_ITEMS: GalleryItem[] = [
-  ...Object.values(FEATURED_SCREENS),
   {
     "id": "queue-56",
     "title": "Up next",
@@ -1604,7 +1820,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'Can I update from the v1.1 beta without uninstalling?',
-    a: 'Install one signed APK over your existing v1.1 build to keep your library and settings. Build 56 uses the same signing key as earlier v1.1 builds.',
+    a: 'Install one signed APK over your existing v1.1 build to keep your library and settings. Build 57 uses the same signing key as earlier v1.1 builds.',
   },
   {
     q: 'Can I install v1.1 over v1.0?',
@@ -1612,7 +1828,7 @@ export const FAQ_ITEMS = [
   },
   {
     q: 'What changed in v1.1?',
-    a: 'Build 56 brings back the standard player with a synced lyric preview. Add Curve, Lyrics, Orbit or Matrix from Miscellaneous → Widgets. Try Bellota and Sacramento offline. In Appearance, try five icon packs and create your own palette with Your lights. The mini player and full player keep the colored seek bar without a ring around play and pause. The release also includes lock screen playback, smart buffering, JamesDSP and optional lossless sources.',
+    a: 'In build 57, open Settings → Appearance → Interface theme to choose Cyberpunk or Default. You can switch at any time and keep your colors, font and icons. The player still shows synced lyrics. Find Curve, Lyrics, Orbit and Matrix in Miscellaneous → Widgets.',
   },
   {
     q: 'Which APK file should I download?',
@@ -1640,10 +1856,18 @@ export const CHANGELOG_RELEASES: ChangelogRelease[] = [
   {
     "version": "V1.1-First release",
     "tag": "v1.1",
-    "date": "December 30, 2026",
+    "date": "January 1, 2027",
     "isLatest": true,
-    "headline": "Standard player, synced lyrics and four home screen widgets",
+    "headline": "Choose the new Cyberpunk interface or keep the original look",
     "groups": [
+      {
+        "heading": "Cyberpunk interface · build 57",
+        "items": [
+          "Open Settings → Appearance → Interface theme and choose Default or Cyberpunk. Existing installations start on Default.",
+          "Cyberpunk brings neon accents, angled panels and a grid backdrop to the Android interface. The player adds a graduated seek bar and matching transport controls.",
+          "Keep your preferred light or dark mode, font, icon style and Your lights palette. Return to Default at any time without resetting these choices."
+        ]
+      },
       {
         "heading": "Standard player and synced lyrics · build 56",
         "items": [

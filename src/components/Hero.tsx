@@ -58,15 +58,11 @@ export function Hero({
 
           {/* Copy */}
           <p className="mt-6 max-w-xl text-base leading-relaxed text-[var(--fg2)] sm:text-lg">
-            Stream music, spin up local folders offline, follow synced lyrics, and sculpt every
-            track with <strong className="font-semibold text-[var(--fg)]">8D Audio</strong>, room
-            reverb, and a{' '}
-            <strong className="font-semibold text-[var(--fg)]">seven-band equalizer</strong> —
-            wrapped in Liquid Glass for Android.
+            Play your library offline, follow synced lyrics and tune the sound with 8D Audio and a seven-band equalizer. Try the new <strong className="font-semibold text-[var(--fg)]">Cyberpunk</strong> interface or keep the original look.
           </p>
 
           <button type="button" onClick={() => onScrollTo('#gallery')} className="mt-5 inline-flex cursor-pointer items-center gap-1.5 text-left text-sm font-semibold text-[var(--accent)] hover:underline">
-            Explore build 56 · Player, lyrics and widgets <ArrowDownRight className="h-4 w-4 shrink-0" />
+            See Cyberpunk in build 57 <ArrowDownRight className="h-4 w-4 shrink-0" />
           </button>
 
           {/* CTA pills */}
@@ -153,7 +149,7 @@ export function Hero({
               />
             </div>
 
-            {/* Standard player */}
+            {/* Cyberpunk player */}
             <div className="orb-border float-slow relative z-20 w-[52%] max-w-[244px] rounded-[34px] bg-[#0a060f] p-2 shadow-[0_36px_90px_rgba(0,0,0,0.82)]">
               <img
                 src={FEATURED_SCREENS.player.image}

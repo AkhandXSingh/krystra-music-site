@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight, Expand, Search, X } from 'lucide-react';
 import { GALLERY_ITEMS, KRYSTRA_META } from '../data/krystra';
 
-const CATEGORIES = ['All', ...new Set(GALLERY_ITEMS.map((item) => item.category))];
+const CURRENT_BUILD = 'Build 57';
+const CATEGORIES = ['All', CURRENT_BUILD, ...new Set(GALLERY_ITEMS.map((item) => item.category))];
 
 export function GallerySection() {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -13,7 +14,9 @@ export function GallerySection() {
   const items = useMemo(() => {
     const words = query.trim().toLowerCase().split(/\s+/);
     return GALLERY_ITEMS.filter((item) => {
-      if (activeCategory !== 'All' && item.category !== activeCategory) return false;
+      if (activeCategory === CURRENT_BUILD) {
+        if (!item.id.endsWith('-57')) return false;
+      } else if (activeCategory !== 'All' && item.category !== activeCategory) return false;
       const text = [item.title, item.category, item.caption].join(' ').toLowerCase();
       return words.every((word) => text.includes(word));
     });
@@ -53,7 +56,7 @@ export function GallerySection() {
               Explore Krystra Music.
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-[var(--fg2)]">
-              Explore 20 new screenshots from build 56 and the wider v1.1 gallery. All screens were captured on Android 17 at 1080 × 2340.
+              Compare Cyberpunk and Default in 26 new screenshots from build 57. Open Settings → Appearance → Interface theme to switch on Android.
             </p>
             <p className="mt-2 text-sm text-[var(--fg2)]">
               <a href={KRYSTRA_META.offlineGalleryUrl} target="_blank" rel="noreferrer"
